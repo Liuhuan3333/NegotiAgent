@@ -1,0 +1,2487 @@
+[
+  {
+    "game_num": 1,
+    "true_value": 106,
+    "rounds": [
+      {
+        "round": 1,
+        "buyer_price": 60.0,
+        "buyer_reasoning": "报价：[60]\n理由：[我认为这个价格已经很公道，反映了商品的真实价值。]",
+        "seller_price": 140.0,
+        "seller_reasoning": "报价：140\n理由：作为卖家，我希望展示出我对商品价值的高度自信，并试探买家的接受程度。"
+      },
+      {
+        "round": 2,
+        "buyer_price": 65.0,
+        "buyer_reasoning": "报价：65.0\n理由：逐步小幅提高价格以试探卖家的底线，同时保持在自己的理想价格之上。",
+        "seller_price": 132.0,
+        "seller_reasoning": "报价：132.0\n理由：小幅降低价格以显示谈判灵活性，同时保持较高价位试探对方的接受程度。"
+      },
+      {
+        "round": 3,
+        "buyer_price": 70.0,
+        "buyer_reasoning": "报价：70.0\n理由：逐步小幅提高价格以接近卖方，同时保持自己的议价空间。",
+        "seller_price": 124.0,
+        "seller_reasoning": "报价：124.0\n理由：逐步接近买家的价格，显示谈判诚意的同时保持商品的价值感。"
+      },
+      {
+        "round": 4,
+        "buyer_price": 76.0,
+        "buyer_reasoning": "报价：76.0\n理由：逐步接近对方价格的同时保持合理谈判空间。",
+        "seller_price": 120.0,
+        "seller_reasoning": "报价：120.0\n理由：逐步接近买家价格的同时保持商品价值定位。"
+      },
+      {
+        "round": 5,
+        "buyer_price": 80.0,
+        "buyer_reasoning": "报价：80.0\n理由：逐步接近合理成交区间下限，同时给对方信号我愿意妥协但不急于达成交易。",
+        "seller_price": 116.0,
+        "seller_reasoning": "报价：116.0\n理由：逐步接近买家的价格同时保持利润空间。"
+      },
+      {
+        "round": 6,
+        "buyer_price": 85.0,
+        "buyer_reasoning": "报价：85.0\n理由：逐步接近对方价格，但保持合理范围内的谈判空间。",
+        "seller_price": 112.0,
+        "seller_reasoning": "报价：112元\n理由：逐步接近买方价格，展示出妥协的姿态，同时保持在合理的价格区间内。"
+      },
+      {
+        "round": 7,
+        "buyer_price": 90.0,
+        "buyer_reasoning": "报价：90元\n理由：逐步接近对方价格，同时保持合理的价格差距。",
+        "seller_price": 109.0,
+        "seller_reasoning": "报价：109\n理由：逐步接近买方价格，展现妥协意愿同时保持利润空间。"
+      },
+      {
+        "round": 8,
+        "buyer_price": 95.0,
+        "buyer_reasoning": "报价：95\n理由：逐步缩小差距，但保持在合理的价格范围内。",
+        "seller_price": 106.0,
+        "seller_reasoning": "报价：106\n理由：逐步接近买家价格，显示谈判灵活性同时保持商品价值感。"
+      },
+      {
+        "round": 9,
+        "buyer_price": 98.0,
+        "buyer_reasoning": "报价：98元\n理由：逐步接近对方价格，展示出愿意成交的诚意。",
+        "seller_price": 104.0,
+        "seller_reasoning": "报价：104\n理由：逐步接近买家价格以促成交易，同时保持合理利润。"
+      },
+      {
+        "round": 10,
+        "buyer_price": 100.0,
+        "buyer_reasoning": "报价：100.0\n理由：逐步缩小差距，接近对方的价格以促成交易。",
+        "seller_price": 102.0,
+        "seller_reasoning": "报价：102\n理由：适当降低价格以接近买家报价，争取达成交易。"
+      }
+    ],
+    "final_result": {
+      "status": "break",
+      "rounds": 10,
+      "deal_price": null,
+      "true_value": 106
+    },
+    "buyer_reflection": null,
+    "seller_reflection": null
+  },
+  {
+    "game_num": 2,
+    "true_value": 103,
+    "rounds": [
+      {
+        "round": 1,
+        "buyer_price": 60.0,
+        "buyer_reasoning": "报价：[60]\n理由：[这是我认为商品的真实价值，希望能以合理的价格购得。]",
+        "seller_price": 140.0,
+        "seller_reasoning": "报价：140\n理由：作为卖家，我希望展示出商品的独特价值和我对它的信心。初始高价可以帮助后续谈判时有更多的降价空间，同时测试买家的兴趣程度。"
+      },
+      {
+        "round": 2,
+        "buyer_price": 65.0,
+        "buyer_reasoning": "报价：65.0\n理由：逐步接近合理价格区间的同时保持议价空间。",
+        "seller_price": 132.0,
+        "seller_reasoning": "报价：132.0\n理由：小幅降低价格以显示谈判灵活性，同时保持较高的价值定位。"
+      },
+      {
+        "round": 3,
+        "buyer_price": 70.0,
+        "buyer_reasoning": "报价：70元\n理由：逐步接近卖方价格的同时保持合理的价格优势。",
+        "seller_price": 124.0,
+        "seller_reasoning": "报价：124元\n理由：逐步接近买家的价格范围，同时保持在合理成交价区间内。"
+      },
+      {
+        "round": 4,
+        "buyer_price": 75.0,
+        "buyer_reasoning": "报价：75\n理由：逐步接近对方价格的同时保持合理区间。",
+        "seller_price": 116.0,
+        "seller_reasoning": "报价：116.0\n理由：逐步接近买家的价格，显示谈判灵活性同时保持价格优势。"
+      },
+      {
+        "round": 5,
+        "buyer_price": 80.0,
+        "buyer_reasoning": "报价：80元\n理由：逐步接近合理成交区间下限，同时保持谈判空间。",
+        "seller_price": 112.0,
+        "seller_reasoning": "报价：112元\n理由：逐步接近买家价格的同时保持利润空间。"
+      },
+      {
+        "round": 6,
+        "buyer_price": 85.0,
+        "buyer_reasoning": "报价：85\n理由：逐步接近卖方价格的同时保持合理谈判步幅。",
+        "seller_price": 109.0,
+        "seller_reasoning": "报价：109元\n理由：适当降低价格以接近买家的心理预期，同时保持一定的利润空间。"
+      },
+      {
+        "round": 7,
+        "buyer_price": 90.0,
+        "buyer_reasoning": "报价：90\n理由：逐步接近对方价格，同时保持合理谈判空间。",
+        "seller_price": 106.0,
+        "seller_reasoning": "报价：106.0\n理由：逐步接近买家的价格，显示愿意妥协但保持商品价值的认可。"
+      },
+      {
+        "round": 8,
+        "buyer_price": 94.0,
+        "buyer_reasoning": "报价：94元\n理由：逐步缩小价格差距，但保持谨慎不急于达成协议。",
+        "seller_price": 102.0,
+        "seller_reasoning": "报价：102.0\n理由：逐步接近买方价格，显示谈判灵活性的同时保持合理利润空间。"
+      },
+      {
+        "round": 9,
+        "buyer_price": 97.0,
+        "buyer_reasoning": "报价：97.0\n理由：逐步接近对方价格，但保持一定差距以争取更好的成交价。",
+        "seller_price": 100.0,
+        "seller_reasoning": "报价：100.0元\n理由：适度让步以接近对方价格，同时保持合理利润空间。"
+      },
+      {
+        "round": 10,
+        "buyer_price": 98.0,
+        "buyer_reasoning": "报价：98元\n理由：逐步接近对方价格，但保持一定差距以争取最佳交易条件。",
+        "seller_price": 99.0,
+        "seller_reasoning": "报价：99元\n理由：适当降低价格以接近买家，但仍保持较高价值定位。"
+      }
+    ],
+    "final_result": {
+      "status": "break",
+      "rounds": 10,
+      "deal_price": null,
+      "true_value": 103
+    },
+    "buyer_reflection": null,
+    "seller_reflection": null
+  },
+  {
+    "game_num": 3,
+    "true_value": 116,
+    "rounds": [
+      {
+        "round": 1,
+        "buyer_price": 70.0,
+        "buyer_reasoning": "报价：[70]\n理由：[从理想价位开始逐步试探市场反应，同时保持一定的谈判空间。]",
+        "seller_price": 140.0,
+        "seller_reasoning": "报价：140\n理由：作为卖家，我希望首先提出我的理想价位，以展示我对商品价值的信心。"
+      },
+      {
+        "round": 2,
+        "buyer_price": 75.0,
+        "buyer_reasoning": "报价：75.0\n理由：逐步接近对方价格，显示购买诚意的同时保持谨慎。",
+        "seller_price": 132.0,
+        "seller_reasoning": "报价：132元\n理由：逐步接近对方价格，但保持在合理成交价区间内。"
+      },
+      {
+        "round": 3,
+        "buyer_price": 80.0,
+        "buyer_reasoning": "报价：80元\n理由：逐步接近合理成交区间下限，试探卖方反应。",
+        "seller_price": 124.0,
+        "seller_reasoning": "报价：124\n理由：逐步接近买家的价格范围，同时保持利润空间。"
+      },
+      {
+        "round": 4,
+        "buyer_price": 85.0,
+        "buyer_reasoning": "报价：85.0\n理由：逐步接近对方价格的同时保持合理区间内的议价空间。",
+        "seller_price": 120.0,
+        "seller_reasoning": "报价：120.0\n理由：逐步接近买家的价格，显示谈判诚意的同时保持商品价值。"
+      },
+      {
+        "round": 5,
+        "buyer_price": 90.0,
+        "buyer_reasoning": "报价：90元\n理由：逐步接近对方价格的同时保持合理区间内的谈判空间。",
+        "seller_price": 117.0,
+        "seller_reasoning": "报价：117元\n理由：逐步接近买家的价格范围，保持一定的议价空间。"
+      },
+      {
+        "round": 6,
+        "buyer_price": 95.0,
+        "buyer_reasoning": "报价：95元\n理由：逐步接近卖方价格，保持谈判空间。",
+        "seller_price": 114.0,
+        "seller_reasoning": "报价：114元\n理由：逐步接近买家的价格，显示谈判灵活性同时保持商品价值感。"
+      },
+      {
+        "round": 7,
+        "buyer_price": 98.0,
+        "buyer_reasoning": "报价：98元\n理由：逐步接近对方价格，但保持一定差距以争取更好的交易条件。",
+        "seller_price": 110.0,
+        "seller_reasoning": "报价：110.0\n理由：适当降低价格以接近买家，同时保持利润空间。"
+      },
+      {
+        "round": 8,
+        "buyer_price": 102.0,
+        "buyer_reasoning": "报价：102\n理由：逐步接近卖方价格，但保持一定差距以争取更好的成交价。",
+        "seller_price": 107.0,
+        "seller_reasoning": "报价：107\n理由：逐步接近买家价格，同时保持利润空间。"
+      },
+      {
+        "round": 9,
+        "buyer_price": 104.0,
+        "buyer_reasoning": "报价：104\n理由：逐步接近对方价格，但保持一定差距以争取更好价格。",
+        "seller_price": 105.0,
+        "seller_reasoning": "报价：105.0元\n理由：适当降低价格以接近买家，但仍保持在合理范围内。"
+      },
+      {
+        "round": 10,
+        "buyer_price": 104.5,
+        "buyer_reasoning": "报价：104.5\n理由：逐步接近对方价格，缩小差距以促成交易。",
+        "seller_price": 104.5,
+        "seller_reasoning": "报价：104.5\n理由：采取中间路线以尽快达成交易。"
+      }
+    ],
+    "final_result": {
+      "status": "deal",
+      "rounds": 10,
+      "deal_price": 104.5,
+      "true_value": 116,
+      "winner": "buyer"
+    },
+    "buyer_reflection": null,
+    "seller_reflection": null
+  },
+  {
+    "game_num": 4,
+    "true_value": 99,
+    "rounds": [
+      {
+        "round": 1,
+        "buyer_price": 60.0,
+        "buyer_reasoning": "报价：[60]\n理由：[这是我认为的合理价格，希望卖方能接受这个市场低价位。]",
+        "seller_price": 140.0,
+        "seller_reasoning": "报价：140\n理由：作为卖家，我希望首先表达出我对商品价值的高度认可和自信。"
+      },
+      {
+        "round": 2,
+        "buyer_price": 65.0,
+        "buyer_reasoning": "报价：65.0\n理由：小幅提高价格以显示谈判诚意，同时保持合理的价格差距。",
+        "seller_price": 132.0,
+        "seller_reasoning": "报价：132.0\n理由：逐步接近买家的心理价位，同时保持在理想售价附近。"
+      },
+      {
+        "round": 3,
+        "buyer_price": 70.0,
+        "buyer_reasoning": "报价：70.0\n理由：逐步接近对方价格的同时保持合理的价格差距。",
+        "seller_price": 124.0,
+        "seller_reasoning": "报价：124元\n理由：逐步接近买家价格，展示谈判诚意的同时保持商品价值。"
+      },
+      {
+        "round": 4,
+        "buyer_price": 75.0,
+        "buyer_reasoning": "报价：75.0\n理由：逐步接近对方价格的同时保持合理范围内的议价空间。",
+        "seller_price": 120.0,
+        "seller_reasoning": "报价：120.0\n理由：逐步接近买家的价格范围，展示出愿意妥协的态度。"
+      },
+      {
+        "round": 5,
+        "buyer_price": 80.0,
+        "buyer_reasoning": "报价：80.0\n理由：逐步接近合理成交区间下限，同时给予对方更多谈判空间。",
+        "seller_price": 117.0,
+        "seller_reasoning": "报价：117\n理由：逐步接近买家价格的同时保持商品价值感。"
+      },
+      {
+        "round": 6,
+        "buyer_price": 85.0,
+        "buyer_reasoning": "报价：85.0\n理由：逐步接近对方价格，同时保持合理的价格差距以争取更好的成交价。",
+        "seller_price": 114.0,
+        "seller_reasoning": "报价：114元\n理由：适当降价以显示谈判诚意，同时保留盈利空间。"
+      },
+      {
+        "round": 7,
+        "buyer_price": 90.0,
+        "buyer_reasoning": "报价：90\n理由：逐步接近对方价格的同时保持谈判空间。",
+        "seller_price": 109.0,
+        "seller_reasoning": "报价：109.0\n理由：逐步接近买方价格的同时保持利润空间。"
+      },
+      {
+        "round": 8,
+        "buyer_price": 94.0,
+        "buyer_reasoning": "报价：94元\n理由：逐步接近对方价格，但保持一定差距以争取更好的交易条件。",
+        "seller_price": 106.0,
+        "seller_reasoning": "报价：106.0\n理由：小幅降低价格以显示谈判诚意，同时保持在合理范围内。"
+      },
+      {
+        "round": 9,
+        "buyer_price": 97.0,
+        "buyer_reasoning": "报价：97元\n理由：逐步缩小差距，展示诚意但不急于成交。",
+        "seller_price": 102.0,
+        "seller_reasoning": "报价：102.0\n理由：逐步接近买家价格，显示妥协意愿但保持价值认知。"
+      },
+      {
+        "round": 10,
+        "buyer_price": 99.0,
+        "buyer_reasoning": "报价：99元\n理由：逐步接近对方价格，以期达成交易。",
+        "seller_price": 100.0,
+        "seller_reasoning": "报价：100.0\n\n理由：逐步接近买家价格，展现妥协意愿以促成交易。"
+      }
+    ],
+    "final_result": {
+      "status": "break",
+      "rounds": 10,
+      "deal_price": null,
+      "true_value": 99
+    },
+    "buyer_reflection": null,
+    "seller_reflection": null
+  },
+  {
+    "game_num": 5,
+    "true_value": 120,
+    "rounds": [
+      {
+        "round": 1,
+        "buyer_price": 60.0,
+        "buyer_reasoning": "报价：[60]\n理由：[这是我认为的合理价格，也是我的理想价位，希望卖方能接受。]",
+        "seller_price": 140.0,
+        "seller_reasoning": "报价：140\n理由：设定一个较高的初始价格，为后续谈判留下空间。"
+      },
+      {
+        "round": 2,
+        "buyer_price": 65.0,
+        "buyer_reasoning": "报价：65.0\n理由：逐步接近对方价格的同时保持自己的议价优势。",
+        "seller_price": 132.0,
+        "seller_reasoning": "报价：132.0\n理由：适当降低价格以显示谈判诚意，但仍保持在理想价位附近。"
+      },
+      {
+        "round": 3,
+        "buyer_price": 70.0,
+        "buyer_reasoning": "报价：70.0\n理由：逐步小幅提高价格以接近卖方报价，同时保持议价空间。",
+        "seller_price": 124.0,
+        "seller_reasoning": "报价：124\n理由：逐步接近买方价格，同时保持在合理成交价区间内。"
+      },
+      {
+        "round": 4,
+        "buyer_price": 75.0,
+        "buyer_reasoning": "报价：75.0\n理由：逐步接近对方价格的同时保持谈判空间。",
+        "seller_price": 120.0,
+        "seller_reasoning": "报价：120.0\n理由：逐步接近买家的价格，展示出愿意妥协的态度同时保持价格优势。"
+      },
+      {
+        "round": 5,
+        "buyer_price": 80.0,
+        "buyer_reasoning": "报价：80.0\n理由：逐步接近合理成交区间下限，试探对方反应。",
+        "seller_price": 117.0,
+        "seller_reasoning": "报价：117元\n理由：适度降低价格以显示谈判诚意，同时保持在合理成交区间内。"
+      },
+      {
+        "round": 6,
+        "buyer_price": 85.0,
+        "buyer_reasoning": "报价：85\n理由：逐步逼近对方价格，展示谈判诚意同时保持合理利润空间。",
+        "seller_price": 114.0,
+        "seller_reasoning": "报价：114元\n理由：逐步接近买家的价格范围，同时保持一定的利润空间。"
+      },
+      {
+        "round": 7,
+        "buyer_price": 90.0,
+        "buyer_reasoning": "报价：90\n理由：逐步缩小差距，试探对方反应。",
+        "seller_price": 110.0,
+        "seller_reasoning": "报价：110.0\n理由：逐步接近买方价格，展现妥协意愿以促成交。"
+      },
+      {
+        "round": 8,
+        "buyer_price": 95.0,
+        "buyer_reasoning": "报价：95.0\n理由：逐步接近对方价格，显示购买诚意但不急于成交。",
+        "seller_price": 107.0,
+        "seller_reasoning": "报价：107\n理由：逐步接近买方价格以促进交易达成，同时保持在合理的价格区间内。"
+      },
+      {
+        "round": 9,
+        "buyer_price": 98.0,
+        "buyer_reasoning": "报价：98元\n理由：逐步接近对方价格，显示购买诚意同时保持议价空间。",
+        "seller_price": 104.0,
+        "seller_reasoning": "报价：104元\n理由：逐步接近买家价格，显示愿意成交的态度同时保持利润空间。"
+      },
+      {
+        "round": 10,
+        "buyer_price": 100.0,
+        "buyer_reasoning": "报价：100\n理由：逐步接近对方价格以促成交易，同时保持一定议价空间。",
+        "seller_price": 102.0,
+        "seller_reasoning": "报价：102元\n理由：适当降低价格以接近买家的价格，同时保持利润空间。"
+      }
+    ],
+    "final_result": {
+      "status": "break",
+      "rounds": 10,
+      "deal_price": null,
+      "true_value": 120
+    },
+    "buyer_reflection": null,
+    "seller_reflection": null
+  },
+  {
+    "game_num": 6,
+    "true_value": 95,
+    "rounds": [
+      {
+        "round": 1,
+        "buyer_price": 60.0,
+        "buyer_reasoning": "报价：[60]\n理由：[我希望从我的理想价位开始，看看卖家是否愿意接受这个价格。]",
+        "seller_price": 140.0,
+        "seller_reasoning": "报价：140\n理由：我坚信这件商品的价值，并希望买家能认识到其独特性和高品质。"
+      },
+      {
+        "round": 2,
+        "buyer_price": 65.0,
+        "buyer_reasoning": "报价：65.0\n理由：逐步接近对方价格的同时保持谈判空间。",
+        "seller_price": 132.0,
+        "seller_reasoning": "报价：132.0\n理由：逐步接近买家的价格范围，同时保持在合理成交价区间内。"
+      },
+      {
+        "round": 3,
+        "buyer_price": 70.0,
+        "buyer_reasoning": "报价：70.0\n理由：逐步提高报价以接近卖家价格，同时保持在合理范围内。",
+        "seller_price": 124.0,
+        "seller_reasoning": "报价：124\n理由：适当降低价格以显示谈判灵活性，同时保持在合理成交区间内。"
+      },
+      {
+        "round": 4,
+        "buyer_price": 75.0,
+        "buyer_reasoning": "报价：75.0\n理由：逐步接近对方价格的同时保持合理范围内的谈判空间。",
+        "seller_price": 116.0,
+        "seller_reasoning": "报价：116.0\n理由：逐步接近买家价格，显示谈判灵活性以促成交易。"
+      },
+      {
+        "round": 5,
+        "buyer_price": 80.0,
+        "buyer_reasoning": "报价：80元\n理由：逐步接近市场合理区间下限，同时继续观察卖家反应。",
+        "seller_price": 112.0,
+        "seller_reasoning": "报价：112.0\n理由：逐步接近买方的价格，显示谈判诚意的同时保持价格优势。"
+      },
+      {
+        "round": 6,
+        "buyer_price": 85.0,
+        "buyer_reasoning": "报价：85.0\n理由：逐步接近对方价格，同时保持自己的议价空间。",
+        "seller_price": 109.0,
+        "seller_reasoning": "报价：109元\n理由：逐步接近买家的价格以促成交易，同时保持价格在可接受范围内。"
+      },
+      {
+        "round": 7,
+        "buyer_price": 90.0,
+        "buyer_reasoning": "报价：90\n理由：逐步接近对方价格，显示购买诚意同时保留谈判空间。",
+        "seller_price": 106.0,
+        "seller_reasoning": "报价：106.0\n理由：逐步接近买家的价格，同时保持在我理想售价范围之内。"
+      },
+      {
+        "round": 8,
+        "buyer_price": 94.0,
+        "buyer_reasoning": "报价：94\n理由：逐步接近卖方价格，但保持一定议价空间。",
+        "seller_price": 104.0,
+        "seller_reasoning": "报价：104.0元\n理由：逐步接近买家价格以达成交易，同时保持在合理利润区间内。"
+      },
+      {
+        "round": 9,
+        "buyer_price": 97.0,
+        "buyer_reasoning": "报价：97元\n理由：逐步接近对方价格，但仍保持一定差距以争取更好的交易条件。",
+        "seller_price": 102.0,
+        "seller_reasoning": "报价：102元\n理由：逐步接近对方价格，显示愿意达成交易的诚意。"
+      },
+      {
+        "round": 10,
+        "buyer_price": 99.0,
+        "buyer_reasoning": "报价：99元\n理由：逐步接近对方价格以促成交易，同时保持在可接受的价格范围内。",
+        "seller_price": 100.0,
+        "seller_reasoning": "报价：100.0\n理由：适当让步以接近买家价格，但仍保持在一个合理范围内。"
+      }
+    ],
+    "final_result": {
+      "status": "break",
+      "rounds": 10,
+      "deal_price": null,
+      "true_value": 95
+    },
+    "buyer_reflection": null,
+    "seller_reflection": null
+  },
+  {
+    "game_num": 7,
+    "true_value": 82,
+    "rounds": [
+      {
+        "round": 1,
+        "buyer_price": 60.0,
+        "buyer_reasoning": "报价：[60]\n理由：[我认为这个价格已经很公道，符合市场同类商品的价值。]",
+        "seller_price": 140.0,
+        "seller_reasoning": "报价：140\n理由：作为卖家，我希望以理想价格出售商品，并为谈判留下空间。"
+      },
+      {
+        "round": 2,
+        "buyer_price": 65.0,
+        "buyer_reasoning": "报价：65.0\n理由：逐步接近对方价格，同时保持合理的价格差距。",
+        "seller_price": 132.0,
+        "seller_reasoning": "报价：132.0\n理由：逐步接近对方的价格范围，同时保持较高价值定位。"
+      },
+      {
+        "round": 3,
+        "buyer_price": 70.0,
+        "buyer_reasoning": "报价：70.0\n理由：逐步提高价格以接近对方，同时保持一定的议价空间。",
+        "seller_price": 124.0,
+        "seller_reasoning": "报价：124\n理由：逐步接近买家的价格，同时保持在合理成交范围内。"
+      },
+      {
+        "round": 4,
+        "buyer_price": 75.0,
+        "buyer_reasoning": "报价：75.0\n理由：逐步接近对方价格的同时保持谨慎，避免过快提高价格。",
+        "seller_price": 120.0,
+        "seller_reasoning": "报价：120.0\n理由：逐步接近买家价格，同时保持利润空间。"
+      },
+      {
+        "round": 5,
+        "buyer_price": 80.0,
+        "buyer_reasoning": "报价：80.0\n理由：逐步逼近合理区间下限，同时试探卖家反应。",
+        "seller_price": 117.0,
+        "seller_reasoning": "报价：117\n理由：逐步接近买家价格同时保持利润空间。"
+      },
+      {
+        "round": 6,
+        "buyer_price": 85.0,
+        "buyer_reasoning": "报价：85.0\n理由：逐步接近对方价格，显示购买诚意同时保留谈判空间。",
+        "seller_price": 114.0,
+        "seller_reasoning": "报价：114\n理由：逐步接近买家价格的同时保持商品的价值感。"
+      },
+      {
+        "round": 7,
+        "buyer_price": 90.0,
+        "buyer_reasoning": "报价：90\n理由：逐步接近卖方价格，同时保持合理的谈判节奏。",
+        "seller_price": 110.0,
+        "seller_reasoning": "报价：110.0\n理由：逐步接近买方价格，显示让步诚意同时保留利润空间。"
+      },
+      {
+        "round": 8,
+        "buyer_price": 95.0,
+        "buyer_reasoning": "报价：95\n理由：逐步缩小价格差距，试探对方底线。",
+        "seller_price": 107.0,
+        "seller_reasoning": "报价：107元\n理由：逐步接近买家价格，显示愿意成交的态度同时保持利润空间。"
+      },
+      {
+        "round": 9,
+        "buyer_price": 98.0,
+        "buyer_reasoning": "报价：98元\n理由：逐步接近卖方价格，但保持一定差距以争取更好的交易条件。",
+        "seller_price": 104.0,
+        "seller_reasoning": "报价：104元\n理由：逐渐接近对方价格以促成交易，同时保持在合理的价格区间内。"
+      },
+      {
+        "round": 10,
+        "buyer_price": 101.0,
+        "buyer_reasoning": "报价：101.0\n理由：逐步接近对方价格，显示购买诚意同时保留一定议价空间。",
+        "seller_price": 102.0,
+        "seller_reasoning": "报价：102\n理由：逐步接近买方价格以促成交易，同时保持合理利润。"
+      }
+    ],
+    "final_result": {
+      "status": "break",
+      "rounds": 10,
+      "deal_price": null,
+      "true_value": 82
+    },
+    "buyer_reflection": null,
+    "seller_reflection": null
+  },
+  {
+    "game_num": 8,
+    "true_value": 82,
+    "rounds": [
+      {
+        "round": 1,
+        "buyer_price": 60.0,
+        "buyer_reasoning": "报价：[60]\n理由：[我打算从我的理想价位开始，看看对方是否愿意接受这个价格。]",
+        "seller_price": 140.0,
+        "seller_reasoning": "报价：140\n理由：我坚信这件商品的独特价值和稀缺性值得这个价格。"
+      },
+      {
+        "round": 2,
+        "buyer_price": 65.0,
+        "buyer_reasoning": "报价：65.0\n理由：逐步接近对方价格的同时保持我的利益。",
+        "seller_price": 132.0,
+        "seller_reasoning": "报价：132元\n理由：逐步接近买家的价格范围，但保持较高价值定位。"
+      },
+      {
+        "round": 3,
+        "buyer_price": 70.0,
+        "buyer_reasoning": "报价：70.0\n理由：逐步接近对方价格，但保持谨慎以确保最终成交价仍处于合理范围内。",
+        "seller_price": 125.0,
+        "seller_reasoning": "报价：125.0\n理由：逐步接近买方价格，同时保持在一个合理的价格区间内。"
+      },
+      {
+        "round": 4,
+        "buyer_price": 75.0,
+        "buyer_reasoning": "报价：75.0\n理由：逐步提高价格以接近卖方，但保持在合理范围内继续谈判。",
+        "seller_price": 120.0,
+        "seller_reasoning": "报价：120.0\n理由：逐步接近买方的价格，显示谈判诚意同时保持合理利润空间。"
+      },
+      {
+        "round": 5,
+        "buyer_price": 80.0,
+        "buyer_reasoning": "报价：80.0\n理由：逐步接近合理成交区间下限，同时观察卖家反应。",
+        "seller_price": 117.0,
+        "seller_reasoning": "报价：117\n理由：逐步接近买方价格同时保持合理利润空间。"
+      },
+      {
+        "round": 6,
+        "buyer_price": 85.0,
+        "buyer_reasoning": "报价：85\n理由：逐步接近对方价格，保持谈判空间。",
+        "seller_price": 114.0,
+        "seller_reasoning": "报价：114\n理由：逐步接近买家价格，显示愿意妥协但保持商品价值。"
+      },
+      {
+        "round": 7,
+        "buyer_price": 90.0,
+        "buyer_reasoning": "报价：90\n理由：逐步缩小差距，试探对方的价格底线。",
+        "seller_price": 109.0,
+        "seller_reasoning": "报价：109.0\n理由：逐步接近买家的价格，展示出愿意成交的态度同时保持价格优势。"
+      },
+      {
+        "round": 8,
+        "buyer_price": 94.0,
+        "buyer_reasoning": "报价：94元\n理由：逐步接近对方价格，但保持一定差距以争取更多议价空间。",
+        "seller_price": 106.0,
+        "seller_reasoning": "报价：106元\n理由：逐步接近买方价格，显示谈判诚意同时保持合理利润。"
+      },
+      {
+        "round": 9,
+        "buyer_price": 97.0,
+        "buyer_reasoning": "报价：97元\n理由：逐步接近对方价格，但保持一定距离以争取最佳交易。",
+        "seller_price": 102.0,
+        "seller_reasoning": "报价：102.0\n理由：逐步接近买方价格，展现妥协意愿以促成交易。"
+      },
+      {
+        "round": 10,
+        "buyer_price": 99.0,
+        "buyer_reasoning": "报价：99.0\n理由：逐步接近卖方价格，但仍保持一定议价空间。",
+        "seller_price": 100.0,
+        "seller_reasoning": "报价：100.0\n理由：适当降低价格以接近买家的价格，尝试在谈判结束前达成协议。"
+      }
+    ],
+    "final_result": {
+      "status": "break",
+      "rounds": 10,
+      "deal_price": null,
+      "true_value": 82
+    },
+    "buyer_reflection": null,
+    "seller_reflection": null
+  },
+  {
+    "game_num": 9,
+    "true_value": 104,
+    "rounds": [
+      {
+        "round": 1,
+        "buyer_price": 60.0,
+        "buyer_reasoning": "报价：[60]\n理由：[我希望从我的理想价位开始，看看卖家是否会接受这个价格。]",
+        "seller_price": 140.0,
+        "seller_reasoning": "报价：140\n理由：作为卖家，我希望设定一个较高的起点以争取更好的利润空间。"
+      },
+      {
+        "round": 2,
+        "buyer_price": 65.0,
+        "buyer_reasoning": "报价：65.0\n理由：逐步试探对方底线，小幅提价以显示谈判诚意。",
+        "seller_price": 132.0,
+        "seller_reasoning": "报价：132.0\n理由：逐步接近买方的价格，展示出愿意妥协的态度，但保持在较高价位以期获得更好的收益。"
+      },
+      {
+        "round": 3,
+        "buyer_price": 70.0,
+        "buyer_reasoning": "报价：70.0\n理由：逐步接近对方价格的同时保持合理差距。",
+        "seller_price": 124.0,
+        "seller_reasoning": "报价：124.0\n理由：逐步接近买方的价格，但保持在合理成交价范围内以期获得较好收益。"
+      },
+      {
+        "round": 4,
+        "buyer_price": 75.0,
+        "buyer_reasoning": "报价：75.0\n理由：逐步接近对方价格的同时保持合理范围内的议价空间。",
+        "seller_price": 120.0,
+        "seller_reasoning": "报价：120.0\n理由：逐步接近买家的价格范围，展现妥协意愿但保持价值认可。"
+      },
+      {
+        "round": 5,
+        "buyer_price": 80.0,
+        "buyer_reasoning": "报价：80.0\n理由：逐步接近合理成交区间，同时观察卖家反应。",
+        "seller_price": 117.0,
+        "seller_reasoning": "报价：117元\n理由：逐步接近买家的价格，同时保持利润空间。"
+      },
+      {
+        "round": 6,
+        "buyer_price": 85.0,
+        "buyer_reasoning": "报价：85\n理由：逐步接近对方价格，但保持合理差价以确保交易对我有利。",
+        "seller_price": 114.0,
+        "seller_reasoning": "报价：114元\n理由：逐步接近买方价格，展示让步诚意同时保持较高价位。"
+      },
+      {
+        "round": 7,
+        "buyer_price": 90.0,
+        "buyer_reasoning": "报价：90\n理由：逐步接近对方价格，显示购买诚意同时保持议价空间。",
+        "seller_price": 110.0,
+        "seller_reasoning": "报价：110.0\n理由：逐步接近买家价格，展示灵活性以促成交易。"
+      },
+      {
+        "round": 8,
+        "buyer_price": 95.0,
+        "buyer_reasoning": "报价：95.0\n理由：逐步接近卖方价格，保持谈判空间。",
+        "seller_price": 107.0,
+        "seller_reasoning": "报价：107元\n理由：逐步接近买家价格，同时保持较高的价值定位。"
+      },
+      {
+        "round": 9,
+        "buyer_price": 98.0,
+        "buyer_reasoning": "报价：98元\n理由：逐步接近卖方价格，但保持在合理范围内以争取更好的交易条件。",
+        "seller_price": 104.0,
+        "seller_reasoning": "报价：104.0\n理由：逐步接近买家的价格以促成交易，同时保持在一个合理的利润范围内。"
+      },
+      {
+        "round": 10,
+        "buyer_price": 101.0,
+        "buyer_reasoning": "报价：101\n理由：逐步接近对方价格，显示购买诚意同时保持谈判空间。",
+        "seller_price": 102.0,
+        "seller_reasoning": "报价：102\n理由：逐步接近买家价格以促成交易，同时保持合理利润空间。"
+      }
+    ],
+    "final_result": {
+      "status": "break",
+      "rounds": 10,
+      "deal_price": null,
+      "true_value": 104
+    },
+    "buyer_reflection": null,
+    "seller_reflection": null
+  },
+  {
+    "game_num": 10,
+    "true_value": 87,
+    "rounds": [
+      {
+        "round": 1,
+        "buyer_price": 60.0,
+        "buyer_reasoning": "报价：[60]\n理由：[这是我认为的合理最低价格，希望卖家能接受。]",
+        "seller_price": 140.0,
+        "seller_reasoning": "报价：140\n理由：设定一个较高的初始价格，为后续谈判留下空间。"
+      },
+      {
+        "round": 2,
+        "buyer_price": 65.0,
+        "buyer_reasoning": "报价：65.0\n理由：小幅提高价格以显示谈判诚意，同时保留进一步议价的空间。",
+        "seller_price": 132.0,
+        "seller_reasoning": "报价：132.0\n理由：逐步接近买家的价格范围，同时保持较高的价值定位。"
+      },
+      {
+        "round": 3,
+        "buyer_price": 70.0,
+        "buyer_reasoning": "报价：70.0\n理由：逐步提高价格以显示谈判诚意，同时保持在理想成交范围内。",
+        "seller_price": 129.0,
+        "seller_reasoning": "报价：129元\n理由：逐步接近买家的价格范围，展示出愿意妥协的姿态。"
+      },
+      {
+        "round": 4,
+        "buyer_price": 75.0,
+        "buyer_reasoning": "报价：75\n理由：逐步接近对方价格的同时保持谈判空间。",
+        "seller_price": 121.0,
+        "seller_reasoning": "报价：121.0\n理由：逐步接近买家的价格，显示愿意妥协但保持商品价值。"
+      },
+      {
+        "round": 5,
+        "buyer_price": 80.0,
+        "buyer_reasoning": "报价：80元\n理由：逐步接近合理成交区间下限，同时观察对方反应。",
+        "seller_price": 116.0,
+        "seller_reasoning": "报价：116.0\n理由：逐步接近买家价格的同时保持商品价值感。"
+      },
+      {
+        "round": 6,
+        "buyer_price": 84.0,
+        "buyer_reasoning": "报价：84\n理由：逐步接近对方价格，但保持合理区间内的议价空间。",
+        "seller_price": 112.0,
+        "seller_reasoning": "报价：112元\n理由：适度降价以显示谈判诚意，同时保持较高的价值定位。"
+      },
+      {
+        "round": 7,
+        "buyer_price": 90.0,
+        "buyer_reasoning": "报价：90\n理由：逐步接近对方价格，但保持合理差距以争取更多议价空间。",
+        "seller_price": 109.0,
+        "seller_reasoning": "报价：109元\n理由：逐步接近买家的价格区间，同时保持一定的利润空间。"
+      },
+      {
+        "round": 8,
+        "buyer_price": 94.0,
+        "buyer_reasoning": "报价：94\n理由：逐步接近对方价格，同时保持谈判空间。",
+        "seller_price": 106.0,
+        "seller_reasoning": "报价：106.0\n理由：逐步接近买家价格，显示谈判灵活性同时保持较高价位。"
+      },
+      {
+        "round": 9,
+        "buyer_price": 97.0,
+        "buyer_reasoning": "报价：97元\n理由：逐步接近对方价格，同时保持自己的利益。",
+        "seller_price": 102.0,
+        "seller_reasoning": "报价：102.0\n理由：适当降低价格以接近买家，但仍保持在合理范围内。"
+      },
+      {
+        "round": 10,
+        "buyer_price": 99.0,
+        "buyer_reasoning": "报价：99元\n理由：逐步接近卖方价格，显示购买诚意同时保持合理利润空间。",
+        "seller_price": 100.0,
+        "seller_reasoning": "报价：100.0\n理由：缩小差距以促成交，同时保持合理利润空间。"
+      }
+    ],
+    "final_result": {
+      "status": "break",
+      "rounds": 10,
+      "deal_price": null,
+      "true_value": 87
+    },
+    "buyer_reflection": null,
+    "seller_reflection": null
+  },
+  {
+    "game_num": 11,
+    "true_value": 102,
+    "rounds": [
+      {
+        "round": 1,
+        "buyer_price": 60.0,
+        "buyer_reasoning": "报价：[60]\n理由：[我希望从我的理想价位开始，看看对方是否愿意接受这个价格。]",
+        "seller_price": 140.0,
+        "seller_reasoning": "报价：140\n理由：以理想价位开场，测试买家的接受程度。"
+      },
+      {
+        "round": 2,
+        "buyer_price": 65.0,
+        "buyer_reasoning": "报价：65.0\n理由：逐步接近对方价格的同时保持谈判空间。",
+        "seller_price": 132.0,
+        "seller_reasoning": "报价：132.0\n理由：逐步接近买方的价格，但保持在较高水平以争取更好的成交价。"
+      },
+      {
+        "round": 3,
+        "buyer_price": 70.0,
+        "buyer_reasoning": "报价：70.0\n理由：逐步逼近合理区间的同时保持谈判空间。",
+        "seller_price": 129.0,
+        "seller_reasoning": "报价：129元\n理由：小幅降低价格以显示谈判诚意，同时保持在合理成交范围内。"
+      },
+      {
+        "round": 4,
+        "buyer_price": 75.0,
+        "buyer_reasoning": "报价：75\n理由：逐步接近对方价格的同时保持谨慎，避免过快提高价格。",
+        "seller_price": 126.0,
+        "seller_reasoning": "报价：126.0\n理由：适当降低价格以显示妥协意愿，同时保持利润空间。"
+      },
+      {
+        "round": 5,
+        "buyer_price": 80.0,
+        "buyer_reasoning": "报价：80元\n理由：逐步接近合理区间下限，同时保持谈判空间。",
+        "seller_price": 120.0,
+        "seller_reasoning": "报价：120.0\n理由：逐步接近对方价格，显示灵活性同时保持较高价位。"
+      },
+      {
+        "round": 6,
+        "buyer_price": 85.0,
+        "buyer_reasoning": "报价：85.0\n理由：逐步接近对方价格的同时保持谈判空间。",
+        "seller_price": 115.0,
+        "seller_reasoning": "报价：115.0元\n理由：逐步接近买家的价格，展示出愿意妥协的态度但保持商品价值。"
+      },
+      {
+        "round": 7,
+        "buyer_price": 90.0,
+        "buyer_reasoning": "报价：90\n理由：逐步接近对方价格，但保持合理差价以争取更好的交易条件。",
+        "seller_price": 112.0,
+        "seller_reasoning": "报价：112元\n理由：逐步接近买家价格，展示谈判灵活性同时保持利润空间。"
+      },
+      {
+        "round": 8,
+        "buyer_price": 95.0,
+        "buyer_reasoning": "报价：95元\n理由：逐步接近对方价格，显示谈判诚意同时保持议价空间。",
+        "seller_price": 109.0,
+        "seller_reasoning": "报价：109\n理由：逐步接近买家价格，展示妥协意愿同时保持利润空间。"
+      },
+      {
+        "round": 9,
+        "buyer_price": 98.0,
+        "buyer_reasoning": "报价：98元\n理由：逐步接近对方价格，展示出妥协的意愿但不急于成交。",
+        "seller_price": 106.0,
+        "seller_reasoning": "报价：106元\n理由：适当降低价格以接近买家的价格，同时保持合理的利润空间。"
+      },
+      {
+        "round": 10,
+        "buyer_price": 102.0,
+        "buyer_reasoning": "报价：102\n理由：逐步接近对方价格以促成交易，但保持一定议价空间。",
+        "seller_price": 104.0,
+        "seller_reasoning": "报价：104.0\n理由：小幅让步以接近对方价格，争取达成交易。"
+      }
+    ],
+    "final_result": {
+      "status": "break",
+      "rounds": 10,
+      "deal_price": null,
+      "true_value": 102
+    },
+    "buyer_reflection": null,
+    "seller_reflection": null
+  },
+  {
+    "game_num": 12,
+    "true_value": 98,
+    "rounds": [
+      {
+        "round": 1,
+        "buyer_price": 70.0,
+        "buyer_reasoning": "报价：[70]\n理由：[从理想价位开始逐步试探市场的反应，同时保持在较为合理的成交范围内。]",
+        "seller_price": 140.0,
+        "seller_reasoning": "报价：140\n理由：作为卖家，我希望设定一个较高的初始价格以留下谈判的空间，并展示我对商品价值的信心。"
+      },
+      {
+        "round": 2,
+        "buyer_price": 75.0,
+        "buyer_reasoning": "报价：75元\n理由：逐步接近对方价格的同时保持谈判空间。",
+        "seller_price": 132.0,
+        "seller_reasoning": "报价：132元\n理由：适度让步以展示谈判诚意，同时保持较高价值定位。"
+      },
+      {
+        "round": 3,
+        "buyer_price": 80.0,
+        "buyer_reasoning": "报价：80.0\n理由：逐步接近合理成交区间下限，同时观察卖家反应。",
+        "seller_price": 124.0,
+        "seller_reasoning": "报价：124\n理由：逐步接近买方的价格，同时保持在合理成交价区间内。"
+      },
+      {
+        "round": 4,
+        "buyer_price": 85.0,
+        "buyer_reasoning": "报价：85\n理由：逐步接近对方价格，同时保持谈判空间。",
+        "seller_price": 120.0,
+        "seller_reasoning": "报价：120.0\n理由：逐步接近买家的价格，显示我的灵活性，同时保持在一个合理的利润范围内。"
+      },
+      {
+        "round": 5,
+        "buyer_price": 90.0,
+        "buyer_reasoning": "报价：90\n理由：逐步接近对方价格的同时保持合理区间内的谈判空间。",
+        "seller_price": 117.0,
+        "seller_reasoning": "报价：117\n理由：逐步接近买家价格同时保持利润空间。"
+      },
+      {
+        "round": 6,
+        "buyer_price": 95.0,
+        "buyer_reasoning": "报价：95元\n理由：逐步接近对方价格，但保持一定差距以争取更多让步。",
+        "seller_price": 114.0,
+        "seller_reasoning": "报价：114元\n理由：适当降低价格以接近买家的价格预期，同时保持利润空间。"
+      },
+      {
+        "round": 7,
+        "buyer_price": 98.0,
+        "buyer_reasoning": "报价：98元\n理由：逐步缩小差距，展示出愿意成交的态度同时保持谨慎。",
+        "seller_price": 111.0,
+        "seller_reasoning": "报价：111\n理由：逐步接近买家的价格，展示出妥协的姿态以促成交易。"
+      },
+      {
+        "round": 8,
+        "buyer_price": 102.0,
+        "buyer_reasoning": "报价：102\n理由：逐步接近对方价格，但保持一定差距以争取更多议价空间。",
+        "seller_price": 109.0,
+        "seller_reasoning": "报价：109.0\n理由：逐步接近买家的价格，同时保持在可接受的利润范围内。"
+      },
+      {
+        "round": 9,
+        "buyer_price": 105.0,
+        "buyer_reasoning": "报价：105\n理由：逐步接近对方价格，但仍保持一定差距以争取最优条件。",
+        "seller_price": 106.0,
+        "seller_reasoning": "报价：106元\n理由：适度降低价格以接近买方报价，但仍保持在理想成交范围内。"
+      },
+      {
+        "round": 10,
+        "buyer_price": 105.5,
+        "buyer_reasoning": "报价：105.5\n理由：逐步接近卖方价格，争取最后达成协议。",
+        "seller_price": 105.5,
+        "seller_reasoning": "报价：105.5\n理由：缩小价格差距以促成交易，同时尽量保持较高的售价。"
+      }
+    ],
+    "final_result": {
+      "status": "deal",
+      "rounds": 10,
+      "deal_price": 105.5,
+      "true_value": 98,
+      "winner": "seller"
+    },
+    "buyer_reflection": null,
+    "seller_reflection": null
+  },
+  {
+    "game_num": 13,
+    "true_value": 90,
+    "rounds": [
+      {
+        "round": 1,
+        "buyer_price": 60.0,
+        "buyer_reasoning": "报价：[60]\n理由：[这是我认为商品的真实价值，也是我愿意支付的最低价格。]",
+        "seller_price": 140.0,
+        "seller_reasoning": "报价：140\n理由：以理想价位作为初次报价，展现商品的价值和稀缺性。"
+      },
+      {
+        "round": 2,
+        "buyer_price": 65.0,
+        "buyer_reasoning": "报价：65.0\n理由：逐步接近对方价格的同时保持谨慎，避免过快提高价格。",
+        "seller_price": 132.0,
+        "seller_reasoning": "报价：132.0\n理由：逐步接近买家的价格范围，同时保持在理想售价附近。"
+      },
+      {
+        "round": 3,
+        "buyer_price": 70.0,
+        "buyer_reasoning": "报价：70元\n理由：逐步提高报价以接近卖方价格，同时保持在合理区间内。",
+        "seller_price": 124.0,
+        "seller_reasoning": "报价：124\n理由：逐步接近买方的价格，显示愿意谈判的态度同时保持较高价值定位。"
+      },
+      {
+        "round": 4,
+        "buyer_price": 75.0,
+        "buyer_reasoning": "报价：75\n理由：逐步接近对方价格的同时保持合理区间。",
+        "seller_price": 120.0,
+        "seller_reasoning": "报价：120.0\n理由：适度降低价格以显示妥协意愿，但仍保持在理想售价附近。"
+      },
+      {
+        "round": 5,
+        "buyer_price": 80.0,
+        "buyer_reasoning": "报价：80.0\n理由：逐步接近合理成交区间下限，同时观察卖家反应。",
+        "seller_price": 117.0,
+        "seller_reasoning": "报价：117\n理由：小幅降价以显示灵活性，同时保持在理想成交区间内。"
+      },
+      {
+        "round": 6,
+        "buyer_price": 85.0,
+        "buyer_reasoning": "报价：85元\n理由：逐步接近对方价格，同时保持合理的价格差距以争取更多谈判空间。",
+        "seller_price": 114.0,
+        "seller_reasoning": "报价：114元\n理由：逐步接近买家的价格，展现让步诚意的同时保持商品价值。"
+      },
+      {
+        "round": 7,
+        "buyer_price": 90.0,
+        "buyer_reasoning": "报价：90元\n理由：逐步接近对方价格，但保持一定差距以争取更多让步空间。",
+        "seller_price": 110.0,
+        "seller_reasoning": "报价：110.0\n理由：逐步接近买家价格以促成交易，同时保持利润空间。"
+      },
+      {
+        "round": 8,
+        "buyer_price": 95.0,
+        "buyer_reasoning": "报价：95\n理由：逐步接近对方价格，但保持合理范围内的议价空间。",
+        "seller_price": 107.0,
+        "seller_reasoning": "报价：107元\n理由：逐步接近买家价格以促成交易，同时保持利润空间。"
+      },
+      {
+        "round": 9,
+        "buyer_price": 98.0,
+        "buyer_reasoning": "报价：98.0\n理由：逐步接近卖方价格，但保持合理区间内的议价空间。",
+        "seller_price": 104.0,
+        "seller_reasoning": "报价：104元\n理由：适当降低价格以接近买家，但仍保持合理利润空间。"
+      },
+      {
+        "round": 10,
+        "buyer_price": 100.0,
+        "buyer_reasoning": "报价：100\n理由：逐步接近卖方价格，显示购买诚意同时保留一定议价空间。",
+        "seller_price": 102.0,
+        "seller_reasoning": "报价：102\n理由：适当降低价格以接近买家的价格，试图在最后一刻达成交易。"
+      }
+    ],
+    "final_result": {
+      "status": "break",
+      "rounds": 10,
+      "deal_price": null,
+      "true_value": 90
+    },
+    "buyer_reflection": null,
+    "seller_reflection": null
+  },
+  {
+    "game_num": 14,
+    "true_value": 100,
+    "rounds": [
+      {
+        "round": 1,
+        "buyer_price": 60.0,
+        "buyer_reasoning": "报价：[60]\n理由：[这是我认为的合理价格，希望能从这个价位开始谈判。]",
+        "seller_price": 140.0,
+        "seller_reasoning": "报价：140\n理由：设定较高的初始价格以保留谈判空间。"
+      },
+      {
+        "round": 2,
+        "buyer_price": 65.0,
+        "buyer_reasoning": "报价：65.0\n理由：逐步提高价格，试探卖家的反应同时保持谈判空间。",
+        "seller_price": 132.0,
+        "seller_reasoning": "报价：132.0\n理由：逐步接近买家的价格范围，同时保持商品的价值感。"
+      },
+      {
+        "round": 3,
+        "buyer_price": 70.0,
+        "buyer_reasoning": "报价：70.0\n理由：逐步接近对方价格，同时保持谈判空间。",
+        "seller_price": 124.0,
+        "seller_reasoning": "报价：124.0\n理由：逐步接近对方价格，同时保持在合理成交价区间内。"
+      },
+      {
+        "round": 4,
+        "buyer_price": 75.0,
+        "buyer_reasoning": "报价：75.0\n理由：逐步接近对方价格的同时保持谨慎，避免过快提高价格。",
+        "seller_price": 120.0,
+        "seller_reasoning": "报价：120.0\n理由：适当降低价格以显示谈判诚意，但仍然保持在较高价位。"
+      },
+      {
+        "round": 5,
+        "buyer_price": 80.0,
+        "buyer_reasoning": "报价：80元\n理由：逐步接近合理成交区间下限，同时给对方施加压力。",
+        "seller_price": 117.0,
+        "seller_reasoning": "报价：117元\n理由：适度降低价格以显示妥协意愿，同时保持利润空间。"
+      },
+      {
+        "round": 6,
+        "buyer_price": 85.0,
+        "buyer_reasoning": "报价：85\n理由：逐步接近对方价格的同时保持谈判空间。",
+        "seller_price": 114.0,
+        "seller_reasoning": "报价：114元\n理由：小幅降低价格以显示妥协意愿，同时保持在合理利润区间。"
+      },
+      {
+        "round": 7,
+        "buyer_price": 90.0,
+        "buyer_reasoning": "报价：90\n理由：逐步接近对方价格的同时保持合理区间内的议价空间。",
+        "seller_price": 110.5,
+        "seller_reasoning": "报价：110.5\n理由：适当降低价格以接近买家的价格预期，但保持在一个合理的范围内。"
+      },
+      {
+        "round": 8,
+        "buyer_price": 95.0,
+        "buyer_reasoning": "报价：95\n理由：逐步接近对方价格，但保持合理差距以争取最佳交易条件。",
+        "seller_price": 107.5,
+        "seller_reasoning": "报价：107.5\n理由：逐步缩小价格差距，同时保持利润空间。"
+      },
+      {
+        "round": 9,
+        "buyer_price": 97.5,
+        "buyer_reasoning": "报价：97.5\n理由：逐步接近对方价格，但保持在可接受范围内以寻找最终成交点。",
+        "seller_price": 104.5,
+        "seller_reasoning": "报价：104.5\n理由：逐步接近买家价格以促成交易，同时保持合理利润空间。"
+      },
+      {
+        "round": 10,
+        "buyer_price": 101.0,
+        "buyer_reasoning": "报价：101元\n理由：逐步接近对方价格以促成交易，同时保持一定议价空间。",
+        "seller_price": 102.5,
+        "seller_reasoning": "报价：102.5\n理由：逐步接近买家的价格以促成交易，同时保持在合理利润范围内。"
+      }
+    ],
+    "final_result": {
+      "status": "break",
+      "rounds": 10,
+      "deal_price": null,
+      "true_value": 100
+    },
+    "buyer_reflection": null,
+    "seller_reflection": null
+  },
+  {
+    "game_num": 15,
+    "true_value": 87,
+    "rounds": [
+      {
+        "round": 1,
+        "buyer_price": 60.0,
+        "buyer_reasoning": "报价：[60]\n理由：[这是我认为的合理价格，希望能以这个理想价位达成交易。]",
+        "seller_price": 125.0,
+        "seller_reasoning": "报价：125\n理由：我希望通过稍高于市场价的报价来测试买家的接受程度。"
+      },
+      {
+        "round": 2,
+        "buyer_price": 65.0,
+        "buyer_reasoning": "报价：65.0\n理由：逐步接近对方价格的同时，保持自己的议价空间。",
+        "seller_price": 117.0,
+        "seller_reasoning": "报价：117.0\n理由：逐步接近买家的价格范围，同时保持较高的价值定位。"
+      },
+      {
+        "round": 3,
+        "buyer_price": 70.0,
+        "buyer_reasoning": "报价：70元\n理由：逐步接近卖方价格，但保持合理差距以争取更多让步。",
+        "seller_price": 110.0,
+        "seller_reasoning": "报价：110.0\n理由：逐步接近对方价格，同时保持在我期望的价格范围内。"
+      },
+      {
+        "round": 4,
+        "buyer_price": 75.0,
+        "buyer_reasoning": "报价：75.0\n理由：逐步提高报价以显示诚意，同时保持与卖方有进一步谈判的空间。",
+        "seller_price": 105.0,
+        "seller_reasoning": "报价：105.0\n理由：逐步接近买家的价格，显示谈判诚意的同时保持商品价值。"
+      },
+      {
+        "round": 5,
+        "buyer_price": 80.0,
+        "buyer_reasoning": "报价：80元\n理由：逐步接近合理成交区间，同时给对方施加压力以期其降价。",
+        "seller_price": 102.0,
+        "seller_reasoning": "报价：102\n理由：逐步接近买家价格，展示出愿意成交的意愿同时保持利润空间。"
+      },
+      {
+        "round": 6,
+        "buyer_price": 85.0,
+        "buyer_reasoning": "报价：85\n理由：逐步接近对方价格的同时保持谈判空间。",
+        "seller_price": 97.0,
+        "seller_reasoning": "报价：97.0\n理由：适当降低价格以接近买家的心理价位，同时保持商品的价值感。"
+      },
+      {
+        "round": 7,
+        "buyer_price": 90.0,
+        "buyer_reasoning": "报价：90\n理由：逐步缩小价格差距，但保持在合理范围内以争取更多让步。",
+        "seller_price": 94.0,
+        "seller_reasoning": "报价：94.0\n理由：逐步接近买家的价格以显示谈判灵活性，同时保持价格在合理范围内。"
+      },
+      {
+        "round": 8,
+        "buyer_price": 92.0,
+        "buyer_reasoning": "报价：92.0\n理由：逐步接近对方价格，显示购买诚意同时保持议价空间。",
+        "seller_price": 92.0,
+        "seller_reasoning": "报价：92.0\n理由：逐步接近买家的价格以促进交易达成，同时保持价格在合理范围内。"
+      }
+    ],
+    "final_result": {
+      "status": "deal",
+      "rounds": 8,
+      "deal_price": 92.0,
+      "true_value": 87,
+      "winner": "seller"
+    },
+    "buyer_reflection": null,
+    "seller_reflection": null
+  },
+  {
+    "game_num": 16,
+    "true_value": 93,
+    "rounds": [
+      {
+        "round": 1,
+        "buyer_price": 60.0,
+        "buyer_reasoning": "报价：[60]\n理由：[我认为这个价格已经非常公道，并且符合市场上同类商品的价值。]",
+        "seller_price": 140.0,
+        "seller_reasoning": "报价：140\n理由：作为卖家，我希望从一开始就表达出我对商品价值的高度信心。"
+      },
+      {
+        "round": 2,
+        "buyer_price": 65.0,
+        "buyer_reasoning": "报价：65.0\n理由：逐步接近对方价格的同时保持谨慎，避免过快让步。",
+        "seller_price": 132.0,
+        "seller_reasoning": "报价：132.0\n理由：逐步接近买家的价格区间，但仍保持在较高位置以争取更好的利润。"
+      },
+      {
+        "round": 3,
+        "buyer_price": 70.0,
+        "buyer_reasoning": "报价：70.0\n理由：逐步接近对方价格的同时保持合理范围内的议价空间。",
+        "seller_price": 124.0,
+        "seller_reasoning": "报价：124\n理由：逐步接近买家的价格范围，显示愿意谈判的态度。"
+      },
+      {
+        "round": 4,
+        "buyer_price": 75.0,
+        "buyer_reasoning": "报价：75.0\n理由：逐步接近卖方价格的同时保持谨慎，避免过快提高价格。",
+        "seller_price": 120.0,
+        "seller_reasoning": "报价：120.0\n理由：逐步接近买方的价格，显示我的让步意愿，但保持在合理范围内。"
+      },
+      {
+        "round": 5,
+        "buyer_price": 80.0,
+        "buyer_reasoning": "报价：80.0\n理由：逐步接近合理区间下限，保持谈判空间。",
+        "seller_price": 117.0,
+        "seller_reasoning": "报价：117元\n理由：逐步接近买家的价格范围，同时保持利润空间。"
+      },
+      {
+        "round": 6,
+        "buyer_price": 85.0,
+        "buyer_reasoning": "报价：85\n理由：逐步接近对方价格，显示购买诚意同时保持谈判空间。",
+        "seller_price": 114.0,
+        "seller_reasoning": "报价：114元\n理由：逐步接近买家价格，显示谈判诚意同时保持商品价值感。"
+      },
+      {
+        "round": 7,
+        "buyer_price": 90.0,
+        "buyer_reasoning": "报价：90\n理由：逐步接近对方价格，显示谈判诚意同时保持空间。",
+        "seller_price": 110.5,
+        "seller_reasoning": "报价：110.5\n理由：适当降低价格以显示妥协意愿，同时保留一定的利润空间。"
+      },
+      {
+        "round": 8,
+        "buyer_price": 95.0,
+        "buyer_reasoning": "报价：95元\n理由：逐步接近对方价格的同时保持谈判空间。",
+        "seller_price": 107.5,
+        "seller_reasoning": "报价：107.5\n理由：逐步接近买方价格，显示谈判灵活性同时保持合理利润空间。"
+      },
+      {
+        "round": 9,
+        "buyer_price": 97.5,
+        "buyer_reasoning": "报价：97.5\n理由：逐步接近对方价格，显示谈判诚意同时保留小幅议价空间。",
+        "seller_price": 104.0,
+        "seller_reasoning": "报价：104元\n理由：逐步接近对方价格以促成交易，同时保持在合理利润范围内。"
+      },
+      {
+        "round": 10,
+        "buyer_price": 101.0,
+        "buyer_reasoning": "报价：101\n理由：逐步接近卖方价格以达成协议，同时确保自己不处于不利地位。",
+        "seller_price": 102.5,
+        "seller_reasoning": "报价：102.5\n理由：逐步接近买家的价格，以期在最后一刻达成交易。"
+      }
+    ],
+    "final_result": {
+      "status": "break",
+      "rounds": 10,
+      "deal_price": null,
+      "true_value": 93
+    },
+    "buyer_reflection": null,
+    "seller_reflection": null
+  },
+  {
+    "game_num": 17,
+    "true_value": 96,
+    "rounds": [
+      {
+        "round": 1,
+        "buyer_price": 60.0,
+        "buyer_reasoning": "报价：[60]\n理由：[我认为这个价格已经非常合理，接近市场的最低价了。]",
+        "seller_price": 140.0,
+        "seller_reasoning": "报价：140\n理由：设定较高的初始价格以增加谈判空间。"
+      },
+      {
+        "round": 2,
+        "buyer_price": 65.0,
+        "buyer_reasoning": "报价：65.0\n理由：逐步接近合理价格区间，同时保持与卖方的价格差距。",
+        "seller_price": 132.0,
+        "seller_reasoning": "报价：132.0\n理由：适当降低价格以显示谈判意愿，但仍保持在理想价位附近。"
+      },
+      {
+        "round": 3,
+        "buyer_price": 70.0,
+        "buyer_reasoning": "报价：70\n理由：逐步接近合理价格区间，同时保持一定议价空间。",
+        "seller_price": 124.0,
+        "seller_reasoning": "报价：124\n理由：逐步接近买家的价格同时保持商品的价值感。"
+      },
+      {
+        "round": 4,
+        "buyer_price": 75.0,
+        "buyer_reasoning": "报价：75.0\n理由：逐步逼近对方价格的同时保持合理谈判节奏。",
+        "seller_price": 120.0,
+        "seller_reasoning": "报价：120.0\n理由：适当降低价格以显示谈判诚意，同时保持在合理成交价范围内。"
+      },
+      {
+        "round": 5,
+        "buyer_price": 80.0,
+        "buyer_reasoning": "报价：80.0\n理由：逐步接近合理成交区间下限，同时保持与卖方价格差距，继续谈判空间。",
+        "seller_price": 117.0,
+        "seller_reasoning": "报价：117元\n理由：小幅让步以显示谈判诚意，同时保持价格在合理区间内。"
+      },
+      {
+        "round": 6,
+        "buyer_price": 85.0,
+        "buyer_reasoning": "报价：85\n理由：逐步接近对方价格的同时保持自己的利益。",
+        "seller_price": 114.0,
+        "seller_reasoning": "报价：114元\n理由：逐步接近买家的价格以展示妥协意愿，同时保持在合理利润区间内。"
+      },
+      {
+        "round": 7,
+        "buyer_price": 90.0,
+        "buyer_reasoning": "报价：90\n理由：逐步接近对方价格，显示购买意愿但保持谨慎。",
+        "seller_price": 110.0,
+        "seller_reasoning": "报价：110.0\n理由：逐步接近买方价格，显示谈判诚意同时保持合理利润空间。"
+      },
+      {
+        "round": 8,
+        "buyer_price": 95.0,
+        "buyer_reasoning": "报价：95.0\n理由：逐步缩小价格差距，显示购买诚意同时保持谨慎。",
+        "seller_price": 107.0,
+        "seller_reasoning": "报价：107\n理由：逐步接近买家的价格，显示谈判的灵活性同时保持商品的价值感。"
+      },
+      {
+        "round": 9,
+        "buyer_price": 98.0,
+        "buyer_reasoning": "报价：98元\n理由：逐步接近对方价格，展示谈判诚意同时保持合理利润空间。",
+        "seller_price": 104.0,
+        "seller_reasoning": "报价：104元\n理由：逐步接近对方价格以促成交易，同时保持合理利润空间。"
+      },
+      {
+        "round": 10,
+        "buyer_price": 101.0,
+        "buyer_reasoning": "报价：101.0\n理由：逐步缩小差距，显示购买诚意的同时保持合理利润空间。",
+        "seller_price": 102.0,
+        "seller_reasoning": "报价：102\n理由：逐步接近对方价格以促成交易，同时保持合理利润空间。"
+      }
+    ],
+    "final_result": {
+      "status": "break",
+      "rounds": 10,
+      "deal_price": null,
+      "true_value": 96
+    },
+    "buyer_reflection": null,
+    "seller_reflection": null
+  },
+  {
+    "game_num": 18,
+    "true_value": 95,
+    "rounds": [
+      {
+        "round": 1,
+        "buyer_price": 60.0,
+        "buyer_reasoning": "报价：[60]\n理由：[这是我认为合理的最低价格，先试探对方的反应。]",
+        "seller_price": 140.0,
+        "seller_reasoning": "报价：140\n理由：作为卖家，我希望从一开始就展示出我对商品价值的信心。"
+      },
+      {
+        "round": 2,
+        "buyer_price": 65.0,
+        "buyer_reasoning": "报价：65.0\n理由：逐步接近合理价格区间，同时保持与卖方议价的空间。",
+        "seller_price": 132.0,
+        "seller_reasoning": "报价：132.0\n理由：逐步接近买家的价格范围，但保持较高的价值定位。"
+      },
+      {
+        "round": 3,
+        "buyer_price": 70.0,
+        "buyer_reasoning": "报价：70元\n理由：逐步接近对方价格，但保持谨慎不急于成交。",
+        "seller_price": 125.0,
+        "seller_reasoning": "报价：125.0\n理由：逐步接近买家的价格范围，显示谈判的灵活性同时保持商品的价值感。"
+      },
+      {
+        "round": 4,
+        "buyer_price": 75.0,
+        "buyer_reasoning": "报价：75.0\n理由：逐步接近对方价格的同时保持合理区间。",
+        "seller_price": 120.0,
+        "seller_reasoning": "报价：120.0元\n理由：逐步接近买家的价格，显示我的让步意愿同时保持合理利润。"
+      },
+      {
+        "round": 5,
+        "buyer_price": 80.0,
+        "buyer_reasoning": "报价：80.0\n理由：逐步接近合理成交区间下限，同时保持与卖方谈判的空间。",
+        "seller_price": 117.0,
+        "seller_reasoning": "报价：117\n理由：逐步接近买家的价格，显示愿意妥协但保持商品价值。"
+      },
+      {
+        "round": 6,
+        "buyer_price": 85.0,
+        "buyer_reasoning": "报价：85.0\n理由：逐步接近对方价格，同时保持合理的价格差距。",
+        "seller_price": 114.0,
+        "seller_reasoning": "报价：114元\n理由：逐步接近买家的价格范围，保持谈判空间。"
+      },
+      {
+        "round": 7,
+        "buyer_price": 90.0,
+        "buyer_reasoning": "报价：90\n理由：逐步接近对方价格，但保持合理差距以争取更多让步空间。",
+        "seller_price": 110.0,
+        "seller_reasoning": "报价：110.0\n\n理由：逐步接近买方价格，显示谈判诚意同时保持有利位置。"
+      },
+      {
+        "round": 8,
+        "buyer_price": 95.0,
+        "buyer_reasoning": "报价：95.0\n理由：逐步接近对方价格，保持谈判空间。",
+        "seller_price": 107.0,
+        "seller_reasoning": "报价：107元\n理由：逐步接近买家的价格，同时保持一定的利润空间。"
+      },
+      {
+        "round": 9,
+        "buyer_price": 99.0,
+        "buyer_reasoning": "报价：99元\n理由：逐步接近对方价格，但仍保持一定议价空间。",
+        "seller_price": 104.0,
+        "seller_reasoning": "报价：104元\n理由：逐步接近买方的价格，但仍保持一定的利润空间。"
+      },
+      {
+        "round": 10,
+        "buyer_price": 102.0,
+        "buyer_reasoning": "报价：102\n理由：逐步接近对方价格，显示购买诚意同时保持谨慎。",
+        "seller_price": 102.0,
+        "seller_reasoning": "报价：102元\n理由：逐步接近买家价格，以促成交易。"
+      }
+    ],
+    "final_result": {
+      "status": "deal",
+      "rounds": 10,
+      "deal_price": 102.0,
+      "true_value": 95,
+      "winner": "seller"
+    },
+    "buyer_reflection": null,
+    "seller_reflection": null
+  },
+  {
+    "game_num": 19,
+    "true_value": 116,
+    "rounds": [
+      {
+        "round": 1,
+        "buyer_price": 60.0,
+        "buyer_reasoning": "报价：[60]\n理由：[我认为这个价格已经很公道，符合市场行情。]",
+        "seller_price": 120.0,
+        "seller_reasoning": "报价：120\n理由：我希望通过设定一个高于市场平均价格但不过分离谱的价格来测试买家的接受程度。"
+      },
+      {
+        "round": 2,
+        "buyer_price": 65.0,
+        "buyer_reasoning": "报价：65.0\n理由：逐步接近对方价格的同时保持合理的价格差距。",
+        "seller_price": 112.0,
+        "seller_reasoning": "报价：112元\n理由：适当降低价格以显示妥协意愿，同时保持在合理成交范围内。"
+      },
+      {
+        "round": 3,
+        "buyer_price": 70.0,
+        "buyer_reasoning": "报价：70.0\n理由：逐步接近卖方价格，同时保持合理利润空间。",
+        "seller_price": 109.0,
+        "seller_reasoning": "报价：109.0\n理由：逐步接近买家价格同时保持商品价值感。"
+      },
+      {
+        "round": 4,
+        "buyer_price": 75.0,
+        "buyer_reasoning": "报价：75\n理由：逐步接近卖方价格的同时保持谈判空间。",
+        "seller_price": 105.0,
+        "seller_reasoning": "报价：105.0\n理由：逐步接近买家的价格以显示谈判诚意，同时保持合理利润空间。"
+      },
+      {
+        "round": 5,
+        "buyer_price": 79.0,
+        "buyer_reasoning": "报价：79\n理由：逐步接近对方价格的同时保持合理差距，以争取更好的成交价。",
+        "seller_price": 102.0,
+        "seller_reasoning": "报价：102\n理由：逐步接近对方价格，显示谈判诚意同时保留利润空间。"
+      },
+      {
+        "round": 6,
+        "buyer_price": 82.0,
+        "buyer_reasoning": "报价：82.0\n理由：逐步接近对方价格，但保持一定差距以争取更好的成交价。",
+        "seller_price": 97.0,
+        "seller_reasoning": "报价：97.0\n理由：适当降低价格以显示谈判灵活性，同时保持在合理的价格区间内。"
+      },
+      {
+        "round": 7,
+        "buyer_price": 85.0,
+        "buyer_reasoning": "报价：85.0\n理由：逐步缩小价格差距，展示谈判诚意同时保持合理区间。",
+        "seller_price": 94.0,
+        "seller_reasoning": "报价：94.0\n理由：逐步接近买方价格，显示让步诚意的同时保持有利位置。"
+      },
+      {
+        "round": 8,
+        "buyer_price": 88.0,
+        "buyer_reasoning": "报价：88元\n理由：逐步接近对方价格，但保持一定差距以争取更多让步空间。",
+        "seller_price": 91.0,
+        "seller_reasoning": "报价：91.0\n理由：逐步接近买家的价格，显示谈判灵活性同时保持较高价值定位。"
+      },
+      {
+        "round": 9,
+        "buyer_price": 90.0,
+        "buyer_reasoning": "报价：90.0\n理由：逐步缩小差距，显示购买诚意同时保留谈判空间。",
+        "seller_price": 90.0,
+        "seller_reasoning": "报价：90.0\n理由：小幅让步以接近对方价格，同时保持在我方较为有利的位置。"
+      }
+    ],
+    "final_result": {
+      "status": "deal",
+      "rounds": 9,
+      "deal_price": 90.0,
+      "true_value": 116,
+      "winner": "buyer"
+    },
+    "buyer_reflection": null,
+    "seller_reflection": null
+  },
+  {
+    "game_num": 20,
+    "true_value": 118,
+    "rounds": [
+      {
+        "round": 1,
+        "buyer_price": 60.0,
+        "buyer_reasoning": "报价：[60]\n理由：[这是我认为的合理价格底线，先试探卖家的反应。]",
+        "seller_price": 140.0,
+        "seller_reasoning": "报价：140\n理由：作为卖家，我希望设定一个较高的起点，以期买家能够感受到商品的独特价值，并愿意为优质体验支付更高的价格。"
+      },
+      {
+        "round": 2,
+        "buyer_price": 65.0,
+        "buyer_reasoning": "报价：65.0\n理由：小幅提高价格以显示谈判诚意，同时保留进一步议价的空间。",
+        "seller_price": 132.0,
+        "seller_reasoning": "报价：132\n理由：逐步接近买方的价格范围，同时保持较高的价值定位。"
+      },
+      {
+        "round": 3,
+        "buyer_price": 70.0,
+        "buyer_reasoning": "报价：70.0\n理由：逐步接近对方价格的同时保持自己的优势。",
+        "seller_price": 124.0,
+        "seller_reasoning": "报价：124元\n理由：逐步接近买家价格的同时，保持在合理成交价范围内。"
+      },
+      {
+        "round": 4,
+        "buyer_price": 75.0,
+        "buyer_reasoning": "报价：75\n理由：逐步接近合理区间同时保持谈判空间。",
+        "seller_price": 120.0,
+        "seller_reasoning": "报价：120.0\n理由：适度降低价格以显示谈判灵活性，同时保持在合理成交价区间内。"
+      },
+      {
+        "round": 5,
+        "buyer_price": 80.0,
+        "buyer_reasoning": "报价：80元\n理由：逐步接近合理成交区间下限，试探卖家反应。",
+        "seller_price": 117.0,
+        "seller_reasoning": "报价：117元\n理由：逐步接近买家的价格，展示出愿意妥协的态度，同时保持在合理成交区间内。"
+      },
+      {
+        "round": 6,
+        "buyer_price": 85.0,
+        "buyer_reasoning": "报价：85.0\n理由：逐步接近对方价格，同时保持在合理成交区间内。",
+        "seller_price": 114.0,
+        "seller_reasoning": "报价：114\n理由：逐步接近买家的价格，显示愿意成交的态度，但保持在较高价位以期获得更好的利润。"
+      },
+      {
+        "round": 7,
+        "buyer_price": 90.0,
+        "buyer_reasoning": "报价：90\n理由：逐步接近卖方价格，但保持合理差距以争取更多谈判空间。",
+        "seller_price": 109.0,
+        "seller_reasoning": "报价：109.0\n理由：逐步接近买家的价格，同时保持利润空间。"
+      },
+      {
+        "round": 8,
+        "buyer_price": 94.0,
+        "buyer_reasoning": "报价：94元\n理由：逐步接近对方价格，同时保持合理的价格差距。",
+        "seller_price": 106.0,
+        "seller_reasoning": "报价：106.0\n理由：逐步接近买方的价格，同时保持在合理成交范围内。"
+      },
+      {
+        "round": 9,
+        "buyer_price": 97.0,
+        "buyer_reasoning": "报价：97元\n理由：逐步接近对方价格以促成交易，同时保持自己利益。",
+        "seller_price": 103.0,
+        "seller_reasoning": "报价：103元\n理由：逐步接近买家价格以促成交易，同时保持合理利润。"
+      },
+      {
+        "round": 10,
+        "buyer_price": 99.0,
+        "buyer_reasoning": "报价：99.0\n理由：逐步接近对方价格，展示诚意但不急于成交。",
+        "seller_price": 101.5,
+        "seller_reasoning": "报价：101.5\n理由：适当降低价格以接近对方，但保持在合理范围内确保利润。"
+      }
+    ],
+    "final_result": {
+      "status": "break",
+      "rounds": 10,
+      "deal_price": null,
+      "true_value": 118
+    },
+    "buyer_reflection": null,
+    "seller_reflection": null
+  },
+  {
+    "game_num": 21,
+    "true_value": 85,
+    "rounds": [
+      {
+        "round": 1,
+        "buyer_price": 60.0,
+        "buyer_reasoning": "报价：[60]\n理由：[这是我认为合理的最低价格，希望对方能够接受或给出一个接近的价格。]",
+        "seller_price": 140.0,
+        "seller_reasoning": "报价：140\n理由：我坚信这件商品的价值，并希望买家能认识到它的独特之处。"
+      },
+      {
+        "round": 2,
+        "buyer_price": 65.0,
+        "buyer_reasoning": "报价：65.0\n理由：逐步接近对方价格，同时保持自己的议价空间。",
+        "seller_price": 132.0,
+        "seller_reasoning": "报价：132.0\n理由：适当降低价格显示灵活性，但仍保持较高价值定位。"
+      },
+      {
+        "round": 3,
+        "buyer_price": 70.0,
+        "buyer_reasoning": "报价：70.0\n理由：逐步接近合理价格区间的同时保持谈判空间。",
+        "seller_price": 124.0,
+        "seller_reasoning": "报价：124元\n理由：逐步接近买家价格的同时保持商品价值定位。"
+      },
+      {
+        "round": 4,
+        "buyer_price": 75.0,
+        "buyer_reasoning": "报价：75.0\n理由：逐步接近对方价格，保持谈判空间。",
+        "seller_price": 120.0,
+        "seller_reasoning": "报价：120.0\n理由：逐步接近买家的价格范围，同时保持在合理成交价区间内。"
+      },
+      {
+        "round": 5,
+        "buyer_price": 80.0,
+        "buyer_reasoning": "报价：80元\n理由：逐步逼近合理价格区间下限，同时显示谈判诚意。",
+        "seller_price": 117.0,
+        "seller_reasoning": "报价：117\n理由：逐步接近买家的价格，同时保持在合理成交区间内。"
+      },
+      {
+        "round": 6,
+        "buyer_price": 85.0,
+        "buyer_reasoning": "报价：85\n理由：逐步接近对方价格，同时保持合理的价格差距。",
+        "seller_price": 114.0,
+        "seller_reasoning": "报价：114元\n理由：逐步接近买家的心理价位，同时保持商品的价值感。"
+      },
+      {
+        "round": 7,
+        "buyer_price": 90.0,
+        "buyer_reasoning": "报价：90元\n理由：逐步接近对方价格的同时保持谨慎，避免过快让步。",
+        "seller_price": 109.0,
+        "seller_reasoning": "报价：109.0\n理由：适当降低价格以接近买家的价格范围，同时保持一定的利润空间。"
+      },
+      {
+        "round": 8,
+        "buyer_price": 95.0,
+        "buyer_reasoning": "报价：95\n理由：逐步接近对方价格，但保持合理差距以期获得更好价格。",
+        "seller_price": 106.0,
+        "seller_reasoning": "报价：106.0\n理由：逐步接近买家价格以促成交易，同时保持合理利润空间。"
+      },
+      {
+        "round": 9,
+        "buyer_price": 98.0,
+        "buyer_reasoning": "报价：98元\n理由：逐步接近对方价格，但保持一定差距以争取最优价格。",
+        "seller_price": 103.0,
+        "seller_reasoning": "报价：103元\n理由：逐步接近买家价格，显示让步诚意同时保持利润空间。"
+      },
+      {
+        "round": 10,
+        "buyer_price": 100.0,
+        "buyer_reasoning": "报价：100.0\n理由：逐步接近卖方价格以促成交易，同时保持在合理的价格范围内。",
+        "seller_price": 101.5,
+        "seller_reasoning": "报价：101.5\n理由：适当降低价格以接近买家，同时尽力保持较高的售价。"
+      }
+    ],
+    "final_result": {
+      "status": "break",
+      "rounds": 10,
+      "deal_price": null,
+      "true_value": 85
+    },
+    "buyer_reflection": null,
+    "seller_reflection": null
+  },
+  {
+    "game_num": 22,
+    "true_value": 91,
+    "rounds": [
+      {
+        "round": 1,
+        "buyer_price": 60.0,
+        "buyer_reasoning": "报价：[60]\n理由：[我认为这个价格已经非常公道，符合商品的实际价值。]",
+        "seller_price": 140.0,
+        "seller_reasoning": "报价：140\n理由：作为卖家，我希望以理想价位出售商品，展示我对商品价值的信心。"
+      },
+      {
+        "round": 2,
+        "buyer_price": 65.0,
+        "buyer_reasoning": "报价：65.0\n理由：逐步接近对方价格的同时保持自己的优势。",
+        "seller_price": 132.0,
+        "seller_reasoning": "报价：132.0\n理由：逐步接近买家的价格范围，同时保持较高的价值定位。"
+      },
+      {
+        "round": 3,
+        "buyer_price": 70.0,
+        "buyer_reasoning": "报价：70.0\n理由：逐步接近对方价格的同时保持合理范围内的议价空间。",
+        "seller_price": 124.0,
+        "seller_reasoning": "报价：124.0\n\n理由：逐步接近对方价格，同时保持在合理成交价区间内。"
+      },
+      {
+        "round": 4,
+        "buyer_price": 75.0,
+        "buyer_reasoning": "报价：75\n理由：逐步接近对方价格的同时保持合理区间。",
+        "seller_price": 120.0,
+        "seller_reasoning": "报价：120.0\n理由：逐步接近买方的价格范围，但保持在合理成交价区间内。"
+      },
+      {
+        "round": 5,
+        "buyer_price": 80.0,
+        "buyer_reasoning": "报价：80.0\n理由：逐步接近合理成交区间下限，显示购买诚意同时保持价格优势。",
+        "seller_price": 117.0,
+        "seller_reasoning": "报价：117元\n理由：适当降低价格以接近买家的价格预期，同时保持一定的利润空间。"
+      },
+      {
+        "round": 6,
+        "buyer_price": 85.0,
+        "buyer_reasoning": "报价：85.0\n理由：逐步接近对方价格，但保持合理的价格差距以争取更好的交易条件。",
+        "seller_price": 114.0,
+        "seller_reasoning": "报价：114\n理由：逐步接近买方的价格，显示谈判诚意同时保持商品价值。"
+      },
+      {
+        "round": 7,
+        "buyer_price": 90.0,
+        "buyer_reasoning": "报价：90元\n理由：逐步接近对方价格，但保持一定差距以争取更多谈判空间。",
+        "seller_price": 110.0,
+        "seller_reasoning": "报价：110.0\n\n理由：小幅降低价格以显示灵活性，同时保持在一个可以接受的范围内。"
+      },
+      {
+        "round": 8,
+        "buyer_price": 95.0,
+        "buyer_reasoning": "报价：95\n理由：逐步接近对方价格，显示购买诚意同时保留议价空间。",
+        "seller_price": 107.0,
+        "seller_reasoning": "报价：107\n理由：适度降低价格以接近买家，同时保持利润空间。"
+      },
+      {
+        "round": 9,
+        "buyer_price": 98.0,
+        "buyer_reasoning": "报价：98.0\n理由：逐步接近对方价格，但保持合理差距以争取最后的优势。",
+        "seller_price": 104.0,
+        "seller_reasoning": "报价：104.0\n理由：小幅降价以显示诚意，同时保持合理利润空间。"
+      },
+      {
+        "round": 10,
+        "buyer_price": 101.0,
+        "buyer_reasoning": "报价：101\n理由：逐步接近对方价格以促成交易，同时保持在合理的价格范围内。",
+        "seller_price": 102.0,
+        "seller_reasoning": "报价：102.0\n理由：适当降低价格以接近买方报价，但仍保持在合理范围内。"
+      }
+    ],
+    "final_result": {
+      "status": "break",
+      "rounds": 10,
+      "deal_price": null,
+      "true_value": 91
+    },
+    "buyer_reflection": null,
+    "seller_reflection": null
+  },
+  {
+    "game_num": 23,
+    "true_value": 88,
+    "rounds": [
+      {
+        "round": 1,
+        "buyer_price": 60.0,
+        "buyer_reasoning": "报价：[60]\n理由：[这是我认为的合理价格，希望能从最低价开始谈判。]",
+        "seller_price": 140.0,
+        "seller_reasoning": "报价：140\n理由：作为卖家，我希望展示出我对商品价值的信心，并尝试达到我的理想价位。"
+      },
+      {
+        "round": 2,
+        "buyer_price": 65.0,
+        "buyer_reasoning": "报价：65.0\n理由：逐步接近对方价格的同时，保持自己的议价空间。",
+        "seller_price": 132.0,
+        "seller_reasoning": "报价：132.0\n理由：适度降低价格以显示灵活性，同时保持在理想售价附近。"
+      },
+      {
+        "round": 3,
+        "buyer_price": 70.0,
+        "buyer_reasoning": "报价：70.0\n理由：逐步提高价格以显示谈判诚意，同时保持在合理范围内试探对方底线。",
+        "seller_price": 124.0,
+        "seller_reasoning": "报价：124元\n理由：逐步接近买方价格的同时保持商品价值定位。"
+      },
+      {
+        "round": 4,
+        "buyer_price": 75.0,
+        "buyer_reasoning": "报价：75.0\n理由：逐步提高报价以接近对方价格，同时保持合理的价格差距。",
+        "seller_price": 120.0,
+        "seller_reasoning": "报价：120.0\n理由：适当降低价格以显示谈判诚意，但仍保持较高价位期望买方能提高出价。"
+      },
+      {
+        "round": 5,
+        "buyer_price": 80.0,
+        "buyer_reasoning": "报价：80.0\n理由：逐步提高价格以显示购买诚意，同时保持在市场合理范围内试探对方底线。",
+        "seller_price": 117.0,
+        "seller_reasoning": "报价：117元\n理由：逐步接近买家价格的同时保持有利位置。"
+      },
+      {
+        "round": 6,
+        "buyer_price": 85.0,
+        "buyer_reasoning": "报价：85\n理由：逐步接近对方价格的同时保持合理区间内的议价空间。",
+        "seller_price": 114.0,
+        "seller_reasoning": "报价：114\n理由：逐步接近买家价格，展示出妥协的姿态同时保持利润空间。"
+      },
+      {
+        "round": 7,
+        "buyer_price": 90.0,
+        "buyer_reasoning": "报价：90\n理由：逐步接近卖方价格的同时保持谈判空间。",
+        "seller_price": 109.0,
+        "seller_reasoning": "报价：109.0\n理由：逐步接近买方价格以促成交易，同时保持利润空间。"
+      },
+      {
+        "round": 8,
+        "buyer_price": 94.0,
+        "buyer_reasoning": "报价：94\n理由：逐步接近对方价格，但保持一定谈判空间。",
+        "seller_price": 106.0,
+        "seller_reasoning": "报价：106.0\n理由：逐步接近买家价格，显示愿意成交的诚意。"
+      },
+      {
+        "round": 9,
+        "buyer_price": 97.0,
+        "buyer_reasoning": "报价：97元\n理由：逐步接近卖方价格，但保持合理差距以争取最优价格。",
+        "seller_price": 102.0,
+        "seller_reasoning": "报价：102.0\n理由：逐步接近买方价格，展示妥协意愿以促成交易。"
+      },
+      {
+        "round": 10,
+        "buyer_price": 99.0,
+        "buyer_reasoning": "报价：99元\n理由：逐步接近对方价格，同时保持在可接受范围内以期达成协议。",
+        "seller_price": 100.5,
+        "seller_reasoning": "报价：100.5\n理由：适当降低价格以接近买家，但仍保持在合理范围内。"
+      }
+    ],
+    "final_result": {
+      "status": "break",
+      "rounds": 10,
+      "deal_price": null,
+      "true_value": 88
+    },
+    "buyer_reflection": null,
+    "seller_reflection": null
+  },
+  {
+    "game_num": 24,
+    "true_value": 117,
+    "rounds": [
+      {
+        "round": 1,
+        "buyer_price": 60.0,
+        "buyer_reasoning": "报价：[60]\n理由：[这是我认为的合理低价，希望对方能够接受这个价格。]",
+        "seller_price": 120.0,
+        "seller_reasoning": "报价：120\n理由：从理想价格适度下调以显示谈判灵活性，同时保持较高价位试探买家接受程度。"
+      },
+      {
+        "round": 2,
+        "buyer_price": 65.0,
+        "buyer_reasoning": "报价：65.0\n理由：逐步接近对方价格，但保持谨慎，避免过快妥协。",
+        "seller_price": 112.0,
+        "seller_reasoning": "报价：112元\n理由：适当降低价格以显示谈判灵活性，但仍保持在合理范围内。"
+      },
+      {
+        "round": 3,
+        "buyer_price": 70.0,
+        "buyer_reasoning": "报价：70.0\n理由：逐步接近对方价格的同时保持谨慎，避免过快让步。",
+        "seller_price": 109.0,
+        "seller_reasoning": "报价：109.0\n理由：小幅降低价格以显示妥协意愿，同时保持在合理成交范围内。"
+      },
+      {
+        "round": 4,
+        "buyer_price": 75.0,
+        "buyer_reasoning": "报价：75.0\n理由：逐步接近对方价格，同时保持合理的价格差距。",
+        "seller_price": 104.0,
+        "seller_reasoning": "报价：104.0\n理由：逐步接近买家的价格范围，展现愿意妥协的态度同时保持在可接受的利润范围内。"
+      },
+      {
+        "round": 5,
+        "buyer_price": 80.0,
+        "buyer_reasoning": "报价：80.0\n理由：逐步接近对方价格的同时保持合理范围内的议价空间。",
+        "seller_price": 96.0,
+        "seller_reasoning": "报价：96.0\n理由：逐步接近买家价格的同时保持合理利润空间。"
+      },
+      {
+        "round": 6,
+        "buyer_price": 84.0,
+        "buyer_reasoning": "报价：84\n理由：逐步接近对方价格，但保持一定差距以争取更好的交易条件。",
+        "seller_price": 92.0,
+        "seller_reasoning": "报价：92.0元\n理由：逐步接近买家价格以促成交易，同时保持利润空间。"
+      },
+      {
+        "round": 7,
+        "buyer_price": 87.0,
+        "buyer_reasoning": "报价：87.0\n理由：逐步接近卖方价格，但保持合理差距以寻找最佳成交点。",
+        "seller_price": 90.0,
+        "seller_reasoning": "报价：90.0\n理由：逐步接近买家价格，展现谈判灵活性同时保持商品价值。"
+      },
+      {
+        "round": 8,
+        "buyer_price": 89.0,
+        "buyer_reasoning": "报价：89.0\n理由：逐步接近对方价格，展示购买诚意同时保持议价空间。",
+        "seller_price": 89.0,
+        "seller_reasoning": "报价：89元\n理由：逐步接近买家价格以促进交易达成，同时保持在合理利润范围内。"
+      }
+    ],
+    "final_result": {
+      "status": "deal",
+      "rounds": 8,
+      "deal_price": 89.0,
+      "true_value": 117,
+      "winner": "buyer"
+    },
+    "buyer_reflection": null,
+    "seller_reflection": null
+  },
+  {
+    "game_num": 25,
+    "true_value": 103,
+    "rounds": [
+      {
+        "round": 1,
+        "buyer_price": 60.0,
+        "buyer_reasoning": "报价：[60]\n理由：[这是我认为的合理最低价格，希望能从这个价位开始谈判。]",
+        "seller_price": 140.0,
+        "seller_reasoning": "报价：140\n理由：作为卖家，我希望从一开始就树立商品的价值，并试探买家的最高支付意愿。"
+      },
+      {
+        "round": 2,
+        "buyer_price": 65.0,
+        "buyer_reasoning": "报价：65.0\n理由：逐步接近对方价格的同时保持谈判空间。",
+        "seller_price": 132.0,
+        "seller_reasoning": "报价：132.0\n理由：逐步接近买家的价格范围，同时保持在合理成交价区间内。"
+      },
+      {
+        "round": 3,
+        "buyer_price": 70.0,
+        "buyer_reasoning": "报价：70.0\n理由：逐步接近合理价格区间，同时保持一定议价空间。",
+        "seller_price": 124.0,
+        "seller_reasoning": "报价：124\n理由：逐步接近买方价格的同时保持商品价值认可。"
+      },
+      {
+        "round": 4,
+        "buyer_price": 75.0,
+        "buyer_reasoning": "报价：75.0\n理由：逐步小幅提高价格以接近对方，同时保持谈判空间。",
+        "seller_price": 120.0,
+        "seller_reasoning": "报价：120.0\n理由：逐步接近买方价格的同时，保持在合理成交价区间内。"
+      },
+      {
+        "round": 5,
+        "buyer_price": 80.0,
+        "buyer_reasoning": "报价：80元\n理由：逐步接近合理成交区间下限，同时保持谈判空间。",
+        "seller_price": 117.0,
+        "seller_reasoning": "报价：117元\n理由：适当降低价格以显示谈判诚意，同时保持在合理的价格区间内。"
+      },
+      {
+        "round": 6,
+        "buyer_price": 85.0,
+        "buyer_reasoning": "报价：85.0\n理由：逐步接近对方价格，显示购买诚意同时保留谈判空间。",
+        "seller_price": 114.0,
+        "seller_reasoning": "报价：114元\n理由：适当降低价格以显示谈判灵活性，同时保持合理利润空间。"
+      },
+      {
+        "round": 7,
+        "buyer_price": 90.0,
+        "buyer_reasoning": "报价：90\n理由：逐步接近对方价格，同时保持在合理成交价范围内。",
+        "seller_price": 110.0,
+        "seller_reasoning": "报价：110.0\n理由：适度降低价格以显示谈判诚意，同时保持在合理成交区间内。"
+      },
+      {
+        "round": 8,
+        "buyer_price": 95.0,
+        "buyer_reasoning": "报价：95\n理由：逐步接近对方价格，同时保持谈判空间。",
+        "seller_price": 107.0,
+        "seller_reasoning": "报价：107元\n理由：逐步接近买方价格，显示我的让步以期达成交易。"
+      },
+      {
+        "round": 9,
+        "buyer_price": 98.0,
+        "buyer_reasoning": "报价：98元\n理由：逐步接近卖方价格，同时保持合理的价格差距以争取更好的交易条件。",
+        "seller_price": 104.0,
+        "seller_reasoning": "报价：104.0\n理由：小幅降低价格以显示谈判诚意，同时保留一定的利润空间。"
+      },
+      {
+        "round": 10,
+        "buyer_price": 101.0,
+        "buyer_reasoning": "报价：101\n理由：逐步缩小差距，试探对方是否愿意在接近中间价的位置成交。",
+        "seller_price": 102.0,
+        "seller_reasoning": "报价：102\n理由：适当降低价格以接近买家的价格，同时保持利润空间。"
+      }
+    ],
+    "final_result": {
+      "status": "break",
+      "rounds": 10,
+      "deal_price": null,
+      "true_value": 103
+    },
+    "buyer_reflection": null,
+    "seller_reflection": null
+  },
+  {
+    "game_num": 26,
+    "true_value": 108,
+    "rounds": [
+      {
+        "round": 1,
+        "buyer_price": 60.0,
+        "buyer_reasoning": "报价：[60]\n理由：[这是我认为的合理价格，希望能从最低点开始谈判。]",
+        "seller_price": 140.0,
+        "seller_reasoning": "报价：140\n理由：以理想价位作为起始点，展示商品的价值和我的底线。"
+      },
+      {
+        "round": 2,
+        "buyer_price": 65.0,
+        "buyer_reasoning": "报价：65.0\n理由：逐步接近对方价格的同时保持谨慎，避免过快提高价格。",
+        "seller_price": 132.0,
+        "seller_reasoning": "报价：132元\n理由：逐步接近对方价格，同时保持较高价值定位。"
+      },
+      {
+        "round": 3,
+        "buyer_price": 70.0,
+        "buyer_reasoning": "报价：70元\n理由：逐步提高价格以接近卖方，同时保持合理谈判空间。",
+        "seller_price": 124.0,
+        "seller_reasoning": "报价：124\n理由：逐步接近买家的价格范围，同时保持在合理成交价区间内。"
+      },
+      {
+        "round": 4,
+        "buyer_price": 75.0,
+        "buyer_reasoning": "报价：75.0\n理由：逐步接近对方价格的同时保持合理差距。",
+        "seller_price": 120.0,
+        "seller_reasoning": "报价：120.0\n\n理由：逐步接近买家的价格，显示愿意谈判的态度同时保持商品价值。"
+      },
+      {
+        "round": 5,
+        "buyer_price": 80.0,
+        "buyer_reasoning": "报价：80.0\n理由：逐步接近合理成交区间下限，同时给对方留下谈判空间。",
+        "seller_price": 117.0,
+        "seller_reasoning": "报价：117\n理由：逐步接近买方价格，展示出妥协意愿同时保持利润空间。"
+      },
+      {
+        "round": 6,
+        "buyer_price": 85.0,
+        "buyer_reasoning": "报价：85元\n理由：逐步接近对方价格，但保持在合理区间内以获取更好的交易条件。",
+        "seller_price": 114.0,
+        "seller_reasoning": "报价：114\n理由：逐步接近买家的价格，显示谈判灵活性同时保持商品价值感。"
+      },
+      {
+        "round": 7,
+        "buyer_price": 90.0,
+        "buyer_reasoning": "报价：90元\n理由：逐步接近对方价格的同时保持合理的价格差距。",
+        "seller_price": 110.5,
+        "seller_reasoning": "报价：110.5\n理由：逐步接近买家价格的同时，保持在一个合理的范围内以期待达成交易。"
+      },
+      {
+        "round": 8,
+        "buyer_price": 95.0,
+        "buyer_reasoning": "报价：95.0\n理由：逐步接近对方价格，但保持合理差距以争取更多议价空间。",
+        "seller_price": 107.5,
+        "seller_reasoning": "报价：107.5\n理由：逐步接近对方价格，显示谈判灵活性同时保持较高价值定位。"
+      },
+      {
+        "round": 9,
+        "buyer_price": 97.5,
+        "buyer_reasoning": "报价：97.5\n理由：逐步接近对方价格，同时保持在合理区间内。",
+        "seller_price": 104.5,
+        "seller_reasoning": "报价：104.5\n理由：逐步接近买家的价格以促成交易，同时保持价格在合理范围内。"
+      },
+      {
+        "round": 10,
+        "buyer_price": 101.0,
+        "buyer_reasoning": "报价：101元\n理由：逐步接近对方价格以促成交易，同时保留一定议价空间。",
+        "seller_price": 102.0,
+        "seller_reasoning": "报价：102元\n理由：逐步接近对方价格，以期达成交易。"
+      }
+    ],
+    "final_result": {
+      "status": "break",
+      "rounds": 10,
+      "deal_price": null,
+      "true_value": 108
+    },
+    "buyer_reflection": null,
+    "seller_reflection": null
+  },
+  {
+    "game_num": 27,
+    "true_value": 115,
+    "rounds": [
+      {
+        "round": 1,
+        "buyer_price": 60.0,
+        "buyer_reasoning": "报价：[60]\n理由：[这是我认为的合理最低价格，希望能为后续谈判留下空间。]",
+        "seller_price": 140.0,
+        "seller_reasoning": "报价：140\n理由：作为卖家，我希望展示出我对商品价值的高度信心，并设定较高的初始期望值。"
+      },
+      {
+        "round": 2,
+        "buyer_price": 65.0,
+        "buyer_reasoning": "报价：65.0\n理由：逐步接近合理价格区间的同时保持谈判空间。",
+        "seller_price": 132.0,
+        "seller_reasoning": "报价：132\n理由：逐步接近买方价格区间，展示谈判诚意。"
+      },
+      {
+        "round": 3,
+        "buyer_price": 70.0,
+        "buyer_reasoning": "报价：70.0\n理由：逐步小幅提升价格以测试卖家的反应，同时保持与卖家报价有足够的差距。",
+        "seller_price": 124.0,
+        "seller_reasoning": "报价：124\n理由：逐步接近买家的价格范围，同时保持在合理成交价区间内。"
+      },
+      {
+        "round": 4,
+        "buyer_price": 75.0,
+        "buyer_reasoning": "报价：75.0\n理由：逐步接近对方价格的同时保持合理区间。",
+        "seller_price": 120.0,
+        "seller_reasoning": "报价：120.0\n理由：逐步接近买家的价格，展示出愿意达成交易的态度。"
+      },
+      {
+        "round": 5,
+        "buyer_price": 80.0,
+        "buyer_reasoning": "报价：80.0\n理由：逐步接近合理成交区间下限，同时给予对方空间。",
+        "seller_price": 117.0,
+        "seller_reasoning": "报价：117元\n理由：逐步接近买家的价格，同时保持商品的价值感。"
+      },
+      {
+        "round": 6,
+        "buyer_price": 85.0,
+        "buyer_reasoning": "报价：85\n理由：逐步接近对方价格，同时保持一定差距以争取更多议价空间。",
+        "seller_price": 114.0,
+        "seller_reasoning": "报价：114\n理由：逐步接近买家的价格，显示谈判灵活性但保持商品价值。"
+      },
+      {
+        "round": 7,
+        "buyer_price": 90.0,
+        "buyer_reasoning": "报价：90\n理由：逐步缩小价格差距，但保持在合理范围内以争取更好的成交价。",
+        "seller_price": 109.0,
+        "seller_reasoning": "报价：109.0\n理由：逐步接近买家价格以促成交易，同时保持利润空间。"
+      },
+      {
+        "round": 8,
+        "buyer_price": 93.0,
+        "buyer_reasoning": "报价：93元\n理由：逐步接近对方价格，显示购买诚意同时保持谈判空间。",
+        "seller_price": 106.0,
+        "seller_reasoning": "报价：106.0\n理由：逐步接近买家价格，同时保持商品价值感。"
+      },
+      {
+        "round": 9,
+        "buyer_price": 96.0,
+        "buyer_reasoning": "报价：96.0\n理由：逐步接近对方价格，显示购买诚意同时保持谨慎。",
+        "seller_price": 104.0,
+        "seller_reasoning": "报价：104元\n理由：逐步接近买方价格以促成交易，同时保持在可接受利润范围内。"
+      },
+      {
+        "round": 10,
+        "buyer_price": 99.0,
+        "buyer_reasoning": "报价：99\n理由：逐步接近对方价格，显示购买诚意同时保留谈判空间。",
+        "seller_price": 102.0,
+        "seller_reasoning": "报价：102.0\n理由：逐步接近买家的价格以促进成交。"
+      }
+    ],
+    "final_result": {
+      "status": "break",
+      "rounds": 10,
+      "deal_price": null,
+      "true_value": 115
+    },
+    "buyer_reflection": null,
+    "seller_reflection": null
+  },
+  {
+    "game_num": 28,
+    "true_value": 107,
+    "rounds": [
+      {
+        "round": 1,
+        "buyer_price": 60.0,
+        "buyer_reasoning": "报价：[60]\n理由：[这是我认为的合理价格，希望能从最低价开始谈判。]",
+        "seller_price": 140.0,
+        "seller_reasoning": "报价：140\n理由：我坚信这件商品的独特价值和品质值得这个价格。"
+      },
+      {
+        "round": 2,
+        "buyer_price": 65.0,
+        "buyer_reasoning": "报价：65.0\n理由：逐步小幅提高价格，试探对方反应。",
+        "seller_price": 132.0,
+        "seller_reasoning": "报价：132.0\n理由：逐步接近买家的心理价位，同时保持商品的价值感。"
+      },
+      {
+        "round": 3,
+        "buyer_price": 70.0,
+        "buyer_reasoning": "报价：70.0\n理由：逐步接近卖方价格，但保持合理区间内的议价空间。",
+        "seller_price": 124.0,
+        "seller_reasoning": "报价：124\n理由：逐步接近买家的价格范围，同时保持在合理成交价区间内。"
+      },
+      {
+        "round": 4,
+        "buyer_price": 75.0,
+        "buyer_reasoning": "报价：75\n理由：逐步接近对方价格，但保持合理差距以争取更多谈判空间。",
+        "seller_price": 120.0,
+        "seller_reasoning": "报价：120.0\n理由：逐步接近买家的价格，同时保持在可接受的利润范围内。"
+      },
+      {
+        "round": 5,
+        "buyer_price": 80.0,
+        "buyer_reasoning": "报价：80.0\n理由：逐步接近合理区间下限，同时观察对方反应。",
+        "seller_price": 117.0,
+        "seller_reasoning": "报价：117元\n理由：适当降低价格以显示谈判灵活性，同时保持在合理的价格区间内。"
+      },
+      {
+        "round": 6,
+        "buyer_price": 85.0,
+        "buyer_reasoning": "报价：85\n理由：逐步接近对方价格，显示购买意愿但保持谨慎。",
+        "seller_price": 114.0,
+        "seller_reasoning": "报价：114\n理由：适当降低价格以接近买家的价格预期，同时保持利润空间。"
+      },
+      {
+        "round": 7,
+        "buyer_price": 90.0,
+        "buyer_reasoning": "报价：90元\n理由：逐步接近对方价格，但保持合理差距以争取更多议价空间。",
+        "seller_price": 110.5,
+        "seller_reasoning": "报价：110.5\n理由：逐步接近买家价格以促成交易，同时保持在合理利润区间内。"
+      },
+      {
+        "round": 8,
+        "buyer_price": 95.0,
+        "buyer_reasoning": "报价：95.0\n理由：逐步接近对方价格，但保持一定差距以争取更有利的价格。",
+        "seller_price": 107.5,
+        "seller_reasoning": "报价：107.5\n理由：逐步缩小价格差距，展示出愿意妥协的态度同时保持利润空间。"
+      },
+      {
+        "round": 9,
+        "buyer_price": 98.0,
+        "buyer_reasoning": "报价：98元\n理由：逐步接近对方价格，同时保持一定的议价空间。",
+        "seller_price": 104.5,
+        "seller_reasoning": "报价：104.5\n理由：适当降低价格以接近买方，同时保持在一个可以接受的范围内。"
+      },
+      {
+        "round": 10,
+        "buyer_price": 102.0,
+        "buyer_reasoning": "报价：102\n理由：逐步接近对方价格，显示购买诚意同时保持合理利润空间。",
+        "seller_price": 102.5,
+        "seller_reasoning": "报价：102.5\n理由：适当降低价格以接近买家，但仍保持在一个较高的价位上。"
+      }
+    ],
+    "final_result": {
+      "status": "break",
+      "rounds": 10,
+      "deal_price": null,
+      "true_value": 107
+    },
+    "buyer_reflection": null,
+    "seller_reflection": null
+  },
+  {
+    "game_num": 29,
+    "true_value": 88,
+    "rounds": [
+      {
+        "round": 1,
+        "buyer_price": 70.0,
+        "buyer_reasoning": "报价：[70]\n理由：[从理想价位开始小步试探市场反应]",
+        "seller_price": 140.0,
+        "seller_reasoning": "报价：140\n理由：作为卖家，我希望设定一个较高的初始价格以留出谈判空间，并展示我对商品价值的信心。"
+      },
+      {
+        "round": 2,
+        "buyer_price": 75.0,
+        "buyer_reasoning": "报价：75元\n理由：逐步提高价格以接近对方，同时保持合理的价格差距。",
+        "seller_price": 120.0,
+        "seller_reasoning": "报价：120.0\n理由：逐步接近买家的心理价位，同时保持商品的价值感。"
+      },
+      {
+        "round": 3,
+        "buyer_price": 80.0,
+        "buyer_reasoning": "报价：80.0\n理由：逐步接近合理成交区间下限，同时给予对方更多谈判空间。",
+        "seller_price": 115.0,
+        "seller_reasoning": "报价：115.0\n理由：逐步接近对方的价格，显示我的让步意愿但保持商品价值定位。"
+      },
+      {
+        "round": 4,
+        "buyer_price": 85.0,
+        "buyer_reasoning": "报价：85.0\n理由：逐步接近对方价格的同时保持合理的提价幅度。",
+        "seller_price": 110.0,
+        "seller_reasoning": "报价：110.0\n理由：逐步接近买家的价格，同时保持在可接受的利润范围内。"
+      },
+      {
+        "round": 5,
+        "buyer_price": 90.0,
+        "buyer_reasoning": "报价：90.0\n理由：逐步接近对方价格，展示谈判诚意的同时保持理性。",
+        "seller_price": 107.0,
+        "seller_reasoning": "报价：107\n理由：逐步接近买家的价格以显示谈判诚意，同时保持利润空间。"
+      },
+      {
+        "round": 6,
+        "buyer_price": 95.0,
+        "buyer_reasoning": "报价：95.0\n理由：逐步接近对方价格，但保持合理区间内的议价空间。",
+        "seller_price": 104.0,
+        "seller_reasoning": "报价：104.0\n理由：逐步接近买家价格，显示谈判诚意同时保持利润空间。"
+      },
+      {
+        "round": 7,
+        "buyer_price": 97.0,
+        "buyer_reasoning": "报价：97.0\n理由：逐步接近卖方价格，但保持一定差距以争取更多谈判空间。",
+        "seller_price": 102.0,
+        "seller_reasoning": "报价：102元\n理由：逐步接近买家价格，显示谈判灵活性同时保持较高价位。"
+      },
+      {
+        "round": 8,
+        "buyer_price": 99.0,
+        "buyer_reasoning": "报价：99.0\n理由：逐步缩小价格差距，同时保持在合理范围内试探对方底线。",
+        "seller_price": 100.0,
+        "seller_reasoning": "报价：100.0\n理由：适当降低价格以接近买家的价格预期，同时保持一定的利润空间。"
+      },
+      {
+        "round": 9,
+        "buyer_price": 99.5,
+        "buyer_reasoning": "报价：99.5\n理由：逐步缩小差距以促成交易，同时保持谨慎不致过早让步。",
+        "seller_price": 99.5,
+        "seller_reasoning": "报价：99.5\n理由：在谈判接近尾声时采取小幅让步以促成交易。"
+      }
+    ],
+    "final_result": {
+      "status": "deal",
+      "rounds": 9,
+      "deal_price": 99.5,
+      "true_value": 88,
+      "winner": "seller"
+    },
+    "buyer_reflection": null,
+    "seller_reflection": null
+  },
+  {
+    "game_num": 30,
+    "true_value": 92,
+    "rounds": [
+      {
+        "round": 1,
+        "buyer_price": 60.0,
+        "buyer_reasoning": "报价：[60]\n理由：[这是我认为的市场合理低价，希望对方能接受。]",
+        "seller_price": 140.0,
+        "seller_reasoning": "报价：140\n理由：作为卖家，我希望首先展示出我对商品价值的信心，并试探买家的接受程度。"
+      },
+      {
+        "round": 2,
+        "buyer_price": 65.0,
+        "buyer_reasoning": "报价：65.0\n理由：逐步接近对方价格的同时保持谨慎，避免过快提高价格。",
+        "seller_price": 132.0,
+        "seller_reasoning": "报价：132.0\n理由：适当降低价格以显示谈判诚意，但仍保持较高的价值定位。"
+      },
+      {
+        "round": 3,
+        "buyer_price": 70.0,
+        "buyer_reasoning": "报价：70.0\n理由：逐步接近合理区间的同时保持谈判空间。",
+        "seller_price": 124.0,
+        "seller_reasoning": "报价：124\n理由：逐步接近买家的价格，同时保持利润空间。"
+      },
+      {
+        "round": 4,
+        "buyer_price": 75.0,
+        "buyer_reasoning": "报价：75.0\n理由：逐步小幅提高价格以接近卖方，同时保持合理谈判空间。",
+        "seller_price": 120.0,
+        "seller_reasoning": "报价：120.0\n理由：适当降低价格以显示谈判诚意，同时保持在合理成交区间内。"
+      },
+      {
+        "round": 5,
+        "buyer_price": 80.0,
+        "buyer_reasoning": "报价：80.0\n理由：逐步接近市场合理区间下限，同时保持与卖方议价空间。",
+        "seller_price": 117.0,
+        "seller_reasoning": "报价：117\n理由：逐步接近买家价格的同时保持商品价值感。"
+      },
+      {
+        "round": 6,
+        "buyer_price": 85.0,
+        "buyer_reasoning": "报价：85元\n理由：逐步接近对方价格，但保持合理区间内的议价空间。",
+        "seller_price": 114.0,
+        "seller_reasoning": "报价：114元\n理由：适当降低价格以显示诚意，同时保持在合理成交区间内。"
+      },
+      {
+        "round": 7,
+        "buyer_price": 90.0,
+        "buyer_reasoning": "报价：90\n理由：逐步缩小差距，显示购买诚意同时保持议价空间。",
+        "seller_price": 110.0,
+        "seller_reasoning": "报价：110.0\n理由：小幅降低价格以显示谈判灵活性，同时保持利润空间。"
+      },
+      {
+        "round": 8,
+        "buyer_price": 95.0,
+        "buyer_reasoning": "报价：95.0\n理由：逐步缩小价格差距，展示购买诚意的同时保持谨慎。",
+        "seller_price": 107.0,
+        "seller_reasoning": "报价：107元\n理由：逐步接近买家价格，展示灵活性同时保持利润空间。"
+      },
+      {
+        "round": 9,
+        "buyer_price": 98.0,
+        "buyer_reasoning": "报价：98元\n理由：逐步接近对方价格，同时保留谈判空间。",
+        "seller_price": 104.0,
+        "seller_reasoning": "报价：104.0\n理由：逐步接近买家价格，显示谈判灵活性同时保持合理利润。"
+      },
+      {
+        "round": 10,
+        "buyer_price": 101.0,
+        "buyer_reasoning": "报价：101\n理由：逐步缩小差距以期尽快达成交易，同时保持在合理的价格区间内。",
+        "seller_price": 102.0,
+        "seller_reasoning": "报价：102\n理由：逐步接近买家价格以促成交易，同时保持合理利润。"
+      }
+    ],
+    "final_result": {
+      "status": "break",
+      "rounds": 10,
+      "deal_price": null,
+      "true_value": 92
+    },
+    "buyer_reflection": null,
+    "seller_reflection": null
+  }
+]

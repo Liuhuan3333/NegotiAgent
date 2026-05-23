@@ -1,0 +1,33 @@
+# NegotiAgent 配置文件
+# 集中管理所有模型和参数设置
+
+models:
+  # 主 LLM 模型（GPU 空闲时使用，19GB 显存）
+  # A800 80GB 上一人占用 < 50% 时推荐
+  llm: "qwen2.5:32b"
+  
+  # 备用 LLM 模型（GPU 紧张时使用，4.7GB 显存）
+  # 质量足够，显存占用低，不会影响他人
+  llm_fallback: "modelscope.cn/Qwen/Qwen2.5-7B-Instruct-GGUF:latest"
+  
+  # 快速测试模型（1.9GB，适合开发调试）
+  llm_fast: "qwen2.5:3b"
+
+# 谈判参数
+negotiation:
+  true_value_range: [80, 120]     # 商品真实价值区间
+  max_rounds: 10                   # 最大谈判轮次
+  buyer_target: 60                 # 买方私有目标价
+  seller_target: 140               # 卖方私有目标价
+
+# 实验参数
+experiment:
+  n_games: 30                      # 每组实验局数
+  n_groups: 3                      # 实验组数（基线/双方反思/仅买方）
+
+# GPU 资源守护
+gpu_guard:
+  threshold_32b_mb: 40000          # 使用 32B 模型需要至少 40GB 空闲显存
+  threshold_fallback_mb: 8000      # 使用 7B 模型需要至少 8GB 空闲显存
+  check_interval: 30               # GPU 检查间隔（秒）
+  max_wait: 1800                   # 最大等待时间（秒）
