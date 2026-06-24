@@ -1,9 +1,11 @@
 import re
 import ollama
+from predictor import OpponentPredictor
 
 # 定义合理的价格边界，防止LLM胡言乱语
 MIN_PRICE = 10
 MAX_PRICE = 200
+
 
 def call_llm(prompt, model="qwen2.5:3b", temperature=0.7):
     """
@@ -26,21 +28,27 @@ def call_llm(prompt, model="qwen2.5:3b", temperature=0.7):
 
 class NegotiationAgent:
     """
-    谈判Agent基础类（目前不含反思机制）。
-    负责构建Prompt、调用LLM、解析报价。
+    谈判 Agent。
+    支持 Reflexion 反思注入 + 对手报价预测。
+    负责构建 Prompt、调用 LLM、解析报价。
     """
     
-    def __init__(self, role, model="qwen2.5:3b", use_reflection=False):
+    def __init__(self, role, model="qwen2.5:3b", use_reflection=False, use_prediction=False):
         """
         :param role: "buyer" 或 "seller"
         :param model: 使用的Ollama模型名
-        :param use_reflection: 是否启用反思（Step 4 实现，目前为False）
+        :param use_reflection: 是否启用反思
+        :param use_prediction: 是否启用对手报价预测
         """
         self.role = role
         self.model = model
         self.use_reflection = use_reflection
-        self.memory_buffer = [] # 预留的反思记忆缓冲区
-        
+        self.use_prediction = use_prediction
+        self.memory_buffer = []  # 反思记忆缓冲区
+
+        # 对手报价预测器
+        self.predictor = OpponentPredictor(role=role) if use_prediction else None
+
         # 设定私有目标底线（与环境规则对齐）
         self.target_price = 60 if role == "buyer" else 140
 
@@ -96,6 +104,9 @@ class NegotiationAgent:
                 f"请结合以上经验调整你的策略。\n"
             )
 
+        # 获取对手报价预测
+        prediction_section = self.get_prediction_section(state)
+
         # 构建完整谈判历史
         history_text = self._build_history_text(state)
 
@@ -109,6 +120,7 @@ class NegotiationAgent:
 你的私有目标底线是：{self.target_price}元（这是你的理想值，实际成交价通常会偏离理想值）。
 {constraint}
 {reflection_section}
+{prediction_section}
 请给出你这一轮的报价，严格按以下格式输出：
 报价：[数字]
 理由：[一句话说明你的策略]"""
@@ -201,12 +213,43 @@ class NegotiationAgent:
                 return state["current_seller_price"] - 2
 
     def add_reflection(self, reflection_text):
-        """预留接口：把反思文字加入记忆"""
+        """把反思文字加入记忆"""
         self.memory_buffer.append(reflection_text)
 
     def clear_memory(self):
         """清空记忆，用于新一局"""
         self.memory_buffer = []
+
+    def train_predictor(self, buyer_history, seller_history):
+        """
+        用一局完整的历史数据训练预测器（局末调用）。
+
+        :param buyer_history: 买方历史报价列表
+        :param seller_history: 卖方历史报价列表
+        """
+        if self.predictor is not None:
+            loss = self.predictor.train(buyer_history, seller_history)
+            return loss
+        return None
+
+    def get_prediction_section(self, state):
+        """
+        获取预测文本段，供 prompt 使用。
+
+        :param state: 当前谈判状态
+        :return: 预测文本或空字符串
+        """
+        if not self.use_prediction or self.predictor is None:
+            return ""
+
+        buyer_hist = state.get("buyer_history", [])
+        seller_hist = state.get("seller_history", [])
+
+        # 需要至少 lookback 轮数据才能预测
+        if len(buyer_hist) < self.predictor.lookback:
+            return ""
+
+        return "\n" + self.predictor.get_prediction_text(buyer_hist, seller_hist) + "\n"
 
 
 # ================= 单元测试与验证 =================

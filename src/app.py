@@ -31,8 +31,8 @@ def run_negotiation_demo(model_name, use_reflection_buyer, use_reflection_seller
                                  use_reflection=use_reflection_buyer)
     else:
         buyer = buyer_state
-        # 同步反思开关：如果用户关了反思但 Agent 有记忆，不清空
         buyer.use_reflection = use_reflection_buyer
+        buyer.model = model_name
 
     if seller_state is None:
         seller = NegotiationAgent(role="seller", model=model_name,
@@ -40,6 +40,7 @@ def run_negotiation_demo(model_name, use_reflection_buyer, use_reflection_seller
     else:
         seller = seller_state
         seller.use_reflection = use_reflection_seller
+        seller.model = model_name
 
     reflector = Reflector(model=model_name)
 

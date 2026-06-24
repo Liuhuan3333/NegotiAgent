@@ -1,6 +1,7 @@
 
 import ollama
 
+
 def call_llm(prompt, model="qwen2.5:3b", temperature=0.7):
     """调用本地 Ollama 大模型"""
     try:

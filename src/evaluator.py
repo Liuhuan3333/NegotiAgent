@@ -48,7 +48,8 @@ def get_results_dir(model_name):
 
 
 def run_experiment(n_games=30, use_reflection_buyer=True, use_reflection_seller=True,
-                   model="qwen2.5:3b", group_name="experiment", max_rounds=10):
+                   model="qwen2.5:3b", group_name="experiment", max_rounds=10,
+                   use_prediction_buyer=False, use_prediction_seller=False):
     """
     运行一组对照实验。
 
@@ -58,18 +59,26 @@ def run_experiment(n_games=30, use_reflection_buyer=True, use_reflection_seller=
     :param model: LLM模型名
     :param group_name: 实验组名称（用于日志文件命名）
     :param max_rounds: 每局最大谈判轮次
+    :param use_prediction_buyer: 买方是否启用对手预测
+    :param use_prediction_seller: 卖方是否启用对手预测
     :return: (game_logs列表, detailed_logs列表)
     """
     results_dir = get_results_dir(model)
     env = NegotiationEnvironment(max_rounds=max_rounds)
-    buyer = NegotiationAgent(role="buyer", model=model, use_reflection=use_reflection_buyer)
-    seller = NegotiationAgent(role="seller", model=model, use_reflection=use_reflection_seller)
+    buyer = NegotiationAgent(role="buyer", model=model,
+                             use_reflection=use_reflection_buyer,
+                             use_prediction=use_prediction_buyer)
+    seller = NegotiationAgent(role="seller", model=model,
+                              use_reflection=use_reflection_seller,
+                              use_prediction=use_prediction_seller)
     reflector = Reflector(model=model)
 
     game_logs = []       # 每局的核心指标
     detailed_logs = []   # 每局的完整LLM输出和反思
 
     label = f"买方反思={'✓' if use_reflection_buyer else '✗'}, 卖方反思={'✓' if use_reflection_seller else '✗'}"
+    if use_prediction_buyer or use_prediction_seller:
+        label += f", 预测={'✓'}"
     print(f"\n{'='*60}")
     print(f"开始实验组: {group_name} ({label})")
     print(f"模型: {model}, 局数: {n_games}, 最大轮次: {max_rounds}")
@@ -125,6 +134,12 @@ def run_experiment(n_games=30, use_reflection_buyer=True, use_reflection_seller=
             ref_s = reflector.generate_reflection("seller", state, result_info)
             seller.add_reflection(ref_s)
             game_detail["seller_reflection"] = ref_s
+
+        # 局末训练预测器（用本局完整历史数据在线学习）
+        if use_prediction_buyer:
+            buyer.train_predictor(state["buyer_history"], state["seller_history"])
+        if use_prediction_seller:
+            seller.train_predictor(state["buyer_history"], state["seller_history"])
 
         game_logs.append({
             "game_num": game_idx,
@@ -186,6 +201,14 @@ def compare_experiments(n_games=30, model="qwen2.5:3b", max_rounds=10):
         n_games, True, False, model, "buyer_only_reflection", max_rounds
     )
     all_detailed["buyer_only_reflection"] = detail_buyer
+    time.sleep(1)
+
+    # 第4组：买方反思+预测，卖方无反思（验证预测的增量价值）
+    logs_buyer_pred, detail_pred = run_experiment(
+        n_games, True, False, model, "buyer_reflection_prediction", max_rounds,
+        use_prediction_buyer=True, use_prediction_seller=False
+    )
+    all_detailed["buyer_prediction"] = detail_pred
 
     def analyze_logs(logs, group_name):
         """对一组的游戏日志进行统计分析。"""
@@ -211,14 +234,16 @@ def compare_experiments(n_games=30, model="qwen2.5:3b", max_rounds=10):
     stats1, df1 = analyze_logs(logs_no_ref, "无反思基线")
     stats2, df2 = analyze_logs(logs_both_ref, "双方反思")
     stats3, df3 = analyze_logs(logs_buyer_ref, "仅买方反思")
+    stats4, df4 = analyze_logs(logs_buyer_pred, "买方反思+预测")
 
-    results_df = pd.DataFrame([stats1, stats2, stats3])
+    results_df = pd.DataFrame([stats1, stats2, stats3, stats4])
 
     results_dir = get_results_dir(model)
     results_df.to_csv(os.path.join(results_dir, "experiment_summary.csv"), index=False, encoding='utf-8-sig')
     df2.to_csv(os.path.join(results_dir, "both_reflection_details.csv"), index=False, encoding='utf-8-sig')
     df1.to_csv(os.path.join(results_dir, "baseline_no_reflection_details.csv"), index=False, encoding='utf-8-sig')
     df3.to_csv(os.path.join(results_dir, "buyer_only_reflection_details.csv"), index=False, encoding='utf-8-sig')
+    df4.to_csv(os.path.join(results_dir, "buyer_prediction_details.csv"), index=False, encoding='utf-8-sig')
 
     return results_df, df2, results_dir, all_detailed
 
@@ -239,8 +264,8 @@ def plot_results(results_df, results_dir, both_ref_detail_df=None, base_detail_d
     fig.suptitle('NegotiAgent  Reflexion 反思机制对照实验结果', fontsize=16, fontweight='bold')
 
     groups = results_df['组别'].tolist()
-    colors = ['#FF6B6B', '#4ECDC4', '#45B7D1']
-    edge_colors = ['#CC4444', '#2E9E95', '#2E8EA6']
+    colors = ['#FF6B6B', '#4ECDC4', '#45B7D1', '#F9A826']
+    edge_colors = ['#CC4444', '#2E9E95', '#2E8EA6', '#C87800']
 
     # ===== 图1：买方胜率 & 成交率对比 =====
     ax1 = axes[0, 0]
@@ -398,12 +423,12 @@ def print_summary(results_df):
 
 # ================= 主入口 =================
 if __name__ == "__main__":
-    N_GAMES = 30
-    MODEL = "qwen2.5:32b"
-    MAX_ROUNDS = 10
+    N_GAMES = 30       # 每组局数（快速测试用 5，正式实验用 30）
+    MODEL = "qwen2.5:32b"   # LLM 模型
+    MAX_ROUNDS = 10     # 每局最大谈判轮次
 
-    print(f"配置: {N_GAMES}局/组 x 3组 = {N_GAMES * 3}局 | 模型: {MODEL} | 最大轮次: {MAX_ROUNDS}")
-    print(f"预计耗时: ~{N_GAMES * 3 * 20 // 60} 分钟\n")
+    print(f"配置: {N_GAMES}局/组 x 4组 = {N_GAMES * 4}局 | 模型: {MODEL} | 最大轮次: {MAX_ROUNDS}")
+    print(f"预计耗时: ~{N_GAMES * 4 * 20 // 60} 分钟\n")
 
     results_df, both_ref_df, results_dir, all_detailed = compare_experiments(
         n_games=N_GAMES, model=MODEL, max_rounds=MAX_ROUNDS
